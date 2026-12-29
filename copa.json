@@ -1,0 +1,251 @@
+{
+  "cia": "copa",
+  "label": "COPA",
+  "unidade": "COPA Linhas Aéreas - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "select",
+  "rotas": [
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "205-204",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "",
+      "base_dest": "PTY-BSB",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "765-734",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "",
+      "base_dest": "PTY-CNF",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GIG",
+      "number_sugerido": "486-487",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "GIG",
+      "number_sugerido": "216-215",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "GIG",
+      "number_sugerido": "873-872",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "PTY-GIG",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PTY-GRU",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "725-758",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "743-744",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "800-841",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "141-140",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "",
+      "base_dest": "PTY-MAO",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    },
+    
+    {
+      "base_atend": "POA",
+      "number_sugerido": "821-820",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+        {
+      "base_atend": "POA",
+      "number_sugerido": "",
+      "base_dest": "PTY-POA",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "POA",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "SSA",
+      "number_sugerido": "752-753",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL TURN",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Rampa 2": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -180,
+        "Inspeção Cargas": -90
+      }
+    },
+        {
+      "base_atend": "SSA",
+      "number_sugerido": "",
+      "base_dest": "PTY-SSA",
+      "classificacao": "INTERNACIONAL RON CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "SSA",
+      "number_sugerido": "",
+      "base_dest": "PTY",
+      "classificacao": "INTERNACIONAL RON PARTIDA",
+      "servicos_sugeridos": {}
+    }
+  ]
+}

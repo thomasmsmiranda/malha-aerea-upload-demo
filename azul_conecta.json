@@ -1,0 +1,376 @@
+{
+  "cia": "azul_conecta",
+  "label": "AZUL CONECTA",
+  "unidade": "AZUL Linhas Aéreas - AZUL Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "select",
+  "comentario": "Modo fechado: Inspeção Conecta -60 obrigatória. Não permite remoção do serviço.",
+  "rotas": [
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "5860",
+      "base_dest": "BVS",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "5862",
+      "base_dest": "BVS",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+        {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+       {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "MCP",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "5320",
+      "base_dest": "MEU",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "5108",
+      "base_dest": "OIA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "5327",
+      "base_dest": "TUR",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+        {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "JPE",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5130",
+      "base_dest": "AAX",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5112",
+      "base_dest": "IAL",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+        {
+      "base_atend": "CNF",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5258",
+      "base_dest": "IZA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5192",
+      "base_dest": "JDF",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5132",
+      "base_dest": "PDF",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "",
+      "base_dest": "POJ",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5148",
+      "base_dest": "RRJ",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5172",
+      "base_dest": "RRJ",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "5252",
+      "base_dest": "VAG",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "",
+      "base_dest": "CWB-UVI",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "5417",
+      "base_dest": "GGJ",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+        {
+      "base_atend": "CWB",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "5418",
+      "base_dest": "GGJ-CWB",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "5445",
+      "base_dest": "TEC",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "",
+      "base_dest": "UMU",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "5445",
+      "base_dest": "UMU-CWB",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "",
+      "base_dest": "UVI",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "5446",
+      "base_dest": "UVI-CWB",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "",
+      "base_dest": "CGH",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "BPS",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "5369",
+      "base_dest": "CJZ-REC",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "5362",
+      "base_dest": "JAW-REC",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "5369",
+      "base_dest": "JPO",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "JPO-REC",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "MSG",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "MVF",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "5102",
+      "base_dest": "QGP-REC",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "THE",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "5362",
+      "base_dest": "SET",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {
+        "Inspeção Conecta": -60
+      }
+    },
+        {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "PNZ",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+            {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "PNZ-REC",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "SSA",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "CKS",
+      "classificacao": "AZUL CONECTA",
+      "servicos_sugeridos": {}
+    }
+  ]
+}

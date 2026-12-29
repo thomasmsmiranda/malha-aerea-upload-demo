@@ -1,0 +1,2430 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload · Malha Aérea</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════
+   TOKENS
+═══════════════════════════════════════════════ */
+:root {
+  --font-sans: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --transition: 0.15s ease;
+}
+[data-theme="dark"] {
+  --bg:               #191919;
+  --surface:          #222325;
+  --surface-alt:      #2E2E2E;
+  --surface-elevated: #2A2B2F;
+  --border:           #2B2C30;
+  --border-bright:    #3A3B40;
+  --text:             #CFCFCF;
+  --text-dim:         #9D9EA2;
+  --text-muted:       #606165;
+  --accent:           #C9D900;
+  --accent-dim:       rgba(201,217,0,0.12);
+  --accent-text:      #191919;
+  --success:          #1CCF7E;
+  --success-dim:      rgba(28,207,126,0.12);
+  --danger:           #E53935;
+  --danger-dim:       rgba(229,57,53,0.12);
+  --warn:             #F59E0B;
+  --shadow:           0 4px 20px rgba(0,0,0,0.5);
+}
+[data-theme="light"] {
+  --bg:               #F5F6FA;
+  --surface:          #FFFFFF;
+  --surface-alt:      #F8F9FC;
+  --surface-elevated: #ECEEF5;
+  --border:           #E2E6EE;
+  --border-bright:    #C8CDD8;
+  --text:             #1A1D2E;
+  --text-dim:         #6B7280;
+  --text-muted:       #9CA3AF;
+  --accent:           #2563EB;
+  --accent-dim:       rgba(37,99,235,0.08);
+  --accent-text:      #FFFFFF;
+  --success:          #16A34A;
+  --success-dim:      rgba(22,163,74,0.1);
+  --danger:           #DC2626;
+  --danger-dim:       rgba(220,38,38,0.08);
+  --warn:             #D97706;
+  --shadow:           0 4px 20px rgba(0,0,0,0.08);
+}
+/* ═══════════════════════════════════════════════
+   RESET & BASE
+═══════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  height: 100%;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  background: var(--bg);
+  color: var(--text);
+  transition: background var(--transition), color var(--transition);
+  overflow: hidden;
+}
+/* ═══════════════════════════════════════════════
+   LAYOUT
+═══════════════════════════════════════════════ */
+.app {
+  display: grid;
+  grid-template-rows: 52px 1fr;
+  height: 100vh;
+}
+.app-body {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  overflow: hidden;
+}
+/* ═══════════════════════════════════════════════
+   HEADER
+═══════════════════════════════════════════════ */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+  border-bottom: 1px solid #2B2C30;
+  background: #191919;
+  position: relative;
+  z-index: 50;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.logo-badge {
+  width: 30px; height: 30px;
+  background: #C9D900;
+  border-radius: 5px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 11px;
+  color: #191919;
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+.logo-text {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: #CFCFCF;
+  letter-spacing: 0.3px;
+}
+.logo-sep {
+  width: 1px; height: 20px;
+  background: #2B2C30;
+}
+.header-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #9D9EA2;
+}
+.header-dev {
+  font-size: 10px;
+  color: #606165;
+  font-family: var(--font-mono);
+  text-align: right;
+  margin-top: 2px;
+}
+.header-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header-stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.header-stat b { color: var(--accent); font-weight: 600; }
+.header-right-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+.btn-theme {
+  width: 32px; height: 32px;
+  border: 1px solid #2B2C30;
+  border-radius: var(--radius);
+  background: #222325;
+  color: #9D9EA2;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  transition: all var(--transition);
+}
+.btn-theme:hover { border-color: #C9D900; color: #C9D900; }
+/* ═══════════════════════════════════════════════
+   SIDEBAR
+═══════════════════════════════════════════════ */
+.sidebar {
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+}
+.sidebar::-webkit-scrollbar { width: 3px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 2px; }
+.sidebar-section {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+/* ═══════════════════════════════════════════════
+   FORM FIELDS
+═══════════════════════════════════════════════ */
+.field { margin-bottom: 10px; }
+.field:last-child { margin-bottom: 0; }
+.field-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-dim);
+  margin-bottom: 5px;
+  letter-spacing: 0.2px;
+}
+.field-label .req { color: var(--accent); font-size: 12px; }
+.field-label .auto-badge {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  padding: 1px 5px;
+  background: var(--success-dim);
+  color: var(--success);
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
+select, input[type="text"], input[type="date"], input[type="time"] {
+  width: 100%;
+  padding: 8px 11px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  appearance: none;
+  -webkit-appearance: none;
+}
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23606165' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 28px;
+  cursor: pointer;
+}
+select:focus, input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-dim);
+}
+select:disabled, input:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+select option { background: var(--surface); color: var(--text); }
+/* Auto field */
+.auto-field {
+  padding: 8px 11px;
+  background: var(--success-dim);
+  border: 1px solid rgba(28,207,126,0.2);
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--success);
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.3px;
+}
+[data-theme="light"] .auto-field {
+  border-color: rgba(22,163,74,0.2);
+}
+.auto-field.empty { color: var(--text-muted); background: var(--bg); border-color: var(--border); font-style: italic; font-size: 13px; }
+/* SLA — campo automático com legenda dinâmica */
+.sla-auto-field {
+  padding: 8px 11px;
+  background: var(--success-dim);
+  border: 1px solid rgba(28,207,126,0.2);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+[data-theme="light"] .sla-auto-field { border-color: rgba(22,163,74,0.2); }
+.sla-auto-value {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--success);
+  letter-spacing: 0.3px;
+}
+.sla-auto-legend {
+  font-size: 11px;
+  color: var(--text-dim);
+  line-height: 1.3;
+}
+.sla-auto-field.pendente {
+  background: var(--bg);
+  border-color: var(--border);
+}
+.sla-auto-field.pendente .sla-auto-value { color: var(--text-muted); font-style: italic; }
+.sla-auto-field.pendente .sla-auto-legend { color: var(--text-muted); }
+/* Ícone de ajuda com tooltip (mesmo padrão CSS-only usado na duplicidade) */
+.info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  border: 1px solid var(--text-muted);
+  color: var(--text-muted);
+  font-size: 9.5px;
+  font-family: var(--font-mono);
+  cursor: default;
+  position: relative;
+  flex-shrink: 0;
+}
+.info-icon[data-tip]:hover::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  width: 230px;
+  max-width: 60vw;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-bright);
+  color: var(--text);
+  font-size: 11.5px;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  padding: 9px 11px;
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  z-index: 30;
+  white-space: normal;
+}
+/* Titulo preview */
+.titulo-display {
+  padding: 9px 11px;
+  background: var(--accent-dim);
+  border: 1px solid rgba(201,217,0,0.2);
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.4px;
+  word-break: break-all;
+  line-height: 1.4;
+}
+[data-theme="light"] .titulo-display {
+  border-color: rgba(37,99,235,0.2);
+}
+.titulo-display.empty { color: var(--text-muted); background: var(--bg); border-color: var(--border); font-style: italic; font-size: 13px; letter-spacing: 0; }
+/* Date/time row */
+.row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+/* ═══════════════════════════════════════════════
+   SERVIÇOS DINÂMICOS
+═══════════════════════════════════════════════ */
+.servicos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.servico-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition);
+  animation: slideIn 0.15s ease;
+}
+/* Serviço, Colaborador e SLA cada um em sua própria linha */
+.servico-item-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.sla-wrap {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.servico-item:hover { border-color: var(--border-bright); }
+.servico-item .field-label { font-size: 11px; margin-bottom: 3px; }
+.servico-item select, .servico-item input {
+  font-size: 13px;
+  padding: 7px 9px;
+}
+.servico-item input[type="number"] {
+  font-family: var(--font-mono);
+  -moz-appearance: textfield;
+}
+.servico-item input[type="number"]::-webkit-outer-spin-button,
+.servico-item input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; }
+.sla-select {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-align: center;
+  padding: 7px 24px 7px 9px;
+}
+.classif-hint { display: none; }
+.sla-manual {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  width: 100%;
+  padding: 7px 9px;
+  background: var(--bg);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  color: var(--text);
+}
+/* ── APAC Search Component ── */
+.apac-wrap {
+  position: relative;
+  width: 100%;
+}
+.apac-input {
+  width: 100%;
+  padding: 7px 28px 7px 9px;
+  font-size: 13px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.apac-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-dim);
+}
+.apac-input.selected {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.apac-arrow {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--text-muted);
+  font-size: 10px;
+  transition: transform var(--transition);
+}
+.apac-wrap.open .apac-arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+.apac-dropdown {
+  position: absolute;
+  top: calc(100% + 3px);
+  left: 0; right: 0;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-bright);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  z-index: 100;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+}
+.apac-dropdown.open { display: block; }
+.apac-dropdown::-webkit-scrollbar { width: 3px; }
+.apac-dropdown::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 2px; }
+.apac-option {
+  padding: 7px 10px;
+  font-size: 13px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background var(--transition);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.apac-option:hover, .apac-option.focused {
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+.apac-option.selected-opt {
+  color: var(--accent);
+  font-weight: 500;
+}
+.apac-empty {
+  padding: 8px 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+.btn-remove-svc {
+  width: 30px; height: 30px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  transition: all var(--transition);
+  align-self: end;
+}
+.btn-remove-svc:hover { border-color: var(--danger); color: var(--danger); background: var(--danger-dim); }
+/* Locked service (AZUL CONECTA) */
+.servico-item.locked {
+  background: var(--accent-dim);
+  border-color: rgba(201,217,0,0.2);
+}
+[data-theme="light"] .servico-item.locked {
+  border-color: rgba(37,99,235,0.2);
+}
+.btn-add-svc {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  background: transparent;
+  border: 1px dashed var(--border-bright);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  transition: all var(--transition);
+}
+.btn-add-svc:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+/* ═══════════════════════════════════════════════
+   BOTÃO PRINCIPAL
+═══════════════════════════════════════════════ */
+.sidebar-footer {
+  padding: 12px 16px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  bottom: 0;
+}
+.btn-add-row {
+  width: 100%;
+  padding: 11px;
+  background: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  transition: all var(--transition);
+  letter-spacing: 0.2px;
+}
+.btn-add-row:hover { filter: brightness(1.1); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(201,217,0,0.3); }
+[data-theme="light"] .btn-add-row:hover { box-shadow: 0 4px 12px rgba(37,99,235,0.3); }
+.btn-add-row:disabled { opacity: 0.3; cursor: not-allowed; transform: none; box-shadow: none; }
+/* ═══════════════════════════════════════════════
+   MAIN PANEL
+═══════════════════════════════════════════════ */
+.main-panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg);
+}
+/* Toolbar */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  flex-shrink: 0;
+}
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+.toolbar-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.rows-pill {
+  padding: 2px 8px;
+  background: var(--accent-dim);
+  border: 1px solid rgba(201,217,0,0.2);
+  border-radius: 20px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--accent);
+  font-weight: 600;
+}
+[data-theme="light"] .rows-pill { border-color: rgba(37,99,235,0.2); }
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.btn-ghost {
+  background: var(--bg);
+  color: var(--text-dim);
+  border: 1px solid var(--border);
+}
+.btn-ghost:hover { border-color: var(--border-bright); color: var(--text); }
+.btn-export {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(201,217,0,0.2);
+}
+.btn-export:hover { filter: brightness(1.08); box-shadow: 0 4px 14px rgba(201,217,0,0.35); }
+[data-theme="light"] .btn-export { box-shadow: 0 2px 8px rgba(37,99,235,0.2); }
+[data-theme="light"] .btn-export:hover { box-shadow: 0 4px 14px rgba(37,99,235,0.35); }
+.btn-export:disabled { opacity: 0.35; cursor: not-allowed; box-shadow: none; filter: none; }
+.btn-danger-ghost {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+.btn-danger-ghost:hover { border-color: var(--danger); color: var(--danger); background: var(--danger-dim); }
+/* ═══════════════════════════════════════════════
+   PREVIEW — CARDS
+═══════════════════════════════════════════════ */
+.preview-wrap {
+  flex: 1;
+  overflow: auto;
+}
+.preview-wrap::-webkit-scrollbar { width: 5px; height: 5px; }
+.preview-wrap::-webkit-scrollbar-track { background: var(--bg); }
+.preview-wrap::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
+/* Empty state */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 12px;
+  color: var(--text-muted);
+}
+.empty-icon {
+  font-size: 36px;
+  opacity: 0.3;
+  filter: grayscale(1);
+}
+.empty-state h3 { font-size: 15px; font-weight: 500; color: var(--text-dim); }
+.empty-state p { font-size: 13px; color: var(--text-muted); text-align: center; max-width: 300px; line-height: 1.6; }
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  padding: 16px;
+  align-content: start;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  transition: border-color var(--transition);
+}
+.card.has-dup {
+  border-color: var(--danger);
+}
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+.card-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.card-title {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.3px;
+  line-height: 1.4;
+  word-break: break-all;
+}
+.card.has-dup .card-title { color: var(--danger); }
+.dup-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px; height: 17px;
+  border-radius: 50%;
+  background: var(--danger-dim);
+  color: var(--danger);
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+  cursor: default;
+  position: relative;
+}
+.card-actions {
+  display: flex;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.btn-edit-row, .btn-del-row {
+  width: 28px; height: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px;
+  transition: all var(--transition);
+}
+.btn-edit-row { color: var(--accent); }
+.btn-edit-row:hover { background: var(--accent-dim); border-color: rgba(201,217,0,0.3); }
+.btn-del-row { color: var(--text-dim); }
+.btn-del-row:hover { color: var(--danger); border-color: var(--danger); background: var(--danger-dim); }
+.card-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.info-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.info-val {
+  display: block;
+  font-size: 13px;
+  color: var(--text);
+}
+.info-resp { color: var(--success); }
+.card-svc {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.svc-header {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+.svc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.svc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 8px 11px;
+  position: relative;
+}
+.svc-row.svc-dup {
+  background: var(--danger-dim);
+  border-color: rgba(229,57,53,0.35);
+}
+.svc-name { font-size: 13px; color: var(--text); font-weight: 500; }
+.svc-dup .svc-name { color: var(--danger); }
+.svc-resp { font-size: 12px; color: var(--success); margin-top: 3px; }
+.svc-sla { font-family: var(--font-mono); font-size: 13px; color: var(--accent); flex-shrink: 0; }
+.svc-dup .svc-sla { color: var(--danger); }
+/* Tooltip de duplicidade (CSS puro, via atributo data-tip) */
+.dup-icon[data-tip]:hover::after,
+.svc-row[data-tip]:hover::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 250px;
+  max-width: 60vw;
+  background: var(--surface-elevated);
+  border: 1px solid rgba(229,57,53,0.4);
+  color: var(--text);
+  font-size: 11.5px;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  padding: 9px 11px;
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  z-index: 30;
+  white-space: normal;
+}
+/* Status bar */
+.status-bar {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  height: 28px;
+  overflow: hidden;
+}
+.ticker-wrap {
+  flex: 1;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.ticker-track {
+  white-space: nowrap;
+  position: absolute;
+  animation: tickerScroll 40s linear infinite;
+  color: var(--text-dim);
+  font-size: 10px;
+  letter-spacing: 0.3px;
+}
+.ticker-track:hover { animation-play-state: paused; }
+@keyframes tickerScroll {
+  0%   { transform: translateX(100vw); }
+  100% { transform: translateX(-100%); }
+}
+.status-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 14px 0 20px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border);
+  height: 100%;
+  white-space: nowrap;
+}
+.status-dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 5px var(--success);
+  flex-shrink: 0;
+}
+.status-dot.loading { background: var(--warn); box-shadow: 0 0 5px var(--warn); animation: pulse 1s infinite; }
+.status-dot.error   { background: var(--danger); box-shadow: 0 0 5px var(--danger); }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+/* ═══════════════════════════════════════════════
+   MODAL
+═══════════════════════════════════════════════ */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.2s;
+}
+.modal-overlay.open { opacity: 1; pointer-events: all; }
+.modal {
+  background: var(--surface);
+  border: 1px solid var(--border-bright);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  width: 420px;
+  max-width: calc(100vw - 32px);
+  box-shadow: var(--shadow);
+  transform: scale(0.95);
+  transition: transform 0.2s;
+}
+.modal-overlay.open .modal { transform: scale(1); }
+.modal h2 { font-size: 16px; margin-bottom: 8px; }
+.modal p { font-size: 13px; color: var(--text-dim); margin-bottom: 20px; line-height: 1.6; }
+.modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
+/* ═══════════════════════════════════════════════
+   TOAST
+═══════════════════════════════════════════════ */
+.toast {
+  position: fixed;
+  bottom: 20px; right: 20px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-bright);
+  border-radius: var(--radius-lg);
+  padding: 10px 16px;
+  font-size: 13px;
+  z-index: 300;
+  display: flex; align-items: center; gap: 8px;
+  box-shadow: var(--shadow);
+  transform: translateY(10px);
+  opacity: 0;
+  transition: all 0.2s cubic-bezier(0.34,1.56,0.64,1);
+  pointer-events: none;
+  max-width: 320px;
+}
+.toast.show { transform: translateY(0); opacity: 1; }
+.toast.success { border-color: rgba(28,207,126,0.4); }
+.toast.error { border-color: rgba(229,57,53,0.4); }
+/* ═══════════════════════════════════════════════
+   VALIDATION
+═══════════════════════════════════════════════ */
+.field-error {
+  font-size: 10.5px;
+  color: var(--danger);
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  display: none;
+}
+.field-error.show { display: block; }
+input.invalid { border-color: var(--danger) !important; }
+/* ═══════════════════════════════════════════════
+   LOADING OVERLAY
+═══════════════════════════════════════════════ */
+.loading-overlay {
+  position: fixed; inset: 0;
+  background: var(--bg);
+  z-index: 400;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px;
+  transition: opacity 0.3s;
+}
+.loading-overlay.hidden { opacity: 0; pointer-events: none; }
+.loading-logo {
+  width: 48px; height: 48px;
+  background: var(--accent);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--accent-text);
+  animation: logoPulse 1.2s ease-in-out infinite;
+}
+@keyframes logoPulse {
+  0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(201,217,0,0.4); }
+  50% { transform: scale(1.05); box-shadow: 0 0 0 8px rgba(201,217,0,0); }
+}
+.loading-text {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-dim);
+  letter-spacing: 1px;
+}
+/* ═══════════════════════════════════════════════
+   TELA DE VERSÃO DESATUALIZADA
+═══════════════════════════════════════════════ */
+.version-error {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #191919;
+  color: #CFCFCF;
+  font-family: 'IBM Plex Sans', sans-serif;
+  text-align: center;
+  padding: 40px 20px;
+  gap: 14px;
+}
+.version-error-badge {
+  width: 56px; height: 56px;
+  background: #C9D900;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  font-size: 18px;
+  color: #191919;
+}
+.version-error h1 { font-size: 21px; font-weight: 600; margin-top: 8px; color: #EDEDED; }
+.version-error p { font-size: 14px; color: #9D9EA2; max-width: 440px; line-height: 1.6; }
+.version-error-link {
+  margin-top: 6px;
+  padding: 11px 22px;
+  background: #C9D900;
+  color: #191919;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+  transition: filter 0.15s ease;
+}
+.version-error-link:hover { filter: brightness(1.1); }
+.version-error-meta {
+  margin-top: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #606165;
+}
+/* ═══════════════════════════════════════════════
+   RESPONSIVE MOBILE
+═══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  html, body { overflow: auto; }
+  .app { grid-template-rows: 52px auto; height: auto; min-height: 100vh; }
+  .app-body { grid-template-columns: 1fr; }
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    max-height: none;
+    overflow: visible;
+  }
+  .main-panel { min-height: 400px; }
+  .header-stat { display: none; }
+  .btn-add-row { font-size: 14px; padding: 12px; }
+  .app { overflow: auto; }
+  .cards-grid { grid-template-columns: 1fr; }
+
+  /* Cabeçalho — evita espremer logo/título/tema em telas estreitas */
+  .header { gap: 8px; padding: 0 10px; }
+  .logo-text { display: none; }
+  .logo-sep { display: none; }
+  .header-title { font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .header-dev { display: none; }
+  .header-right-wrap { align-items: center; }
+  .btn-theme { flex-shrink: 0; }
+}
+</style>
+</head>
+<body>
+<!-- LOADING -->
+<div class="loading-overlay" id="loadingOverlay">
+  <div class="loading-logo">TM</div>
+  <div class="loading-text">CARREGANDO DADOS...</div>
+</div>
+<!-- APP -->
+<div class="app">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <div class="logo-badge">TM</div>
+      <div class="logo-text">MALHA AÉREA — Modelo de Carga</div>
+    </div>
+    <div class="logo-sep"></div>
+    <div class="header-title">Upload</div>
+    <div class="header-right">
+      <div class="header-right-wrap">
+        <button class="btn-theme" id="btnTheme" title="Alternar tema">🌙</button>
+        <div class="header-dev">Desenvolvido por Thomas Müller</div>
+      </div>
+    </div>
+  </header>
+  <!-- BODY -->
+  <div class="app-body">
+    <!-- ═══════════ SIDEBAR ═══════════ -->
+    <aside class="sidebar">
+      <!-- CIA -->
+      <div class="sidebar-section">
+        <div class="section-label">01 · Unidade de Gestão</div>
+        <div class="field">
+          <div class="field-label">CIA (Unidade de Gestão) <span class="req">*</span></div>
+          <select id="selCia">
+            <option value="">Selecione a unidade de gestão...</option>
+          </select>
+        </div>
+      </div>
+      <!-- ROTA -->
+      <div class="sidebar-section">
+        <div class="section-label">02 · Rota</div>
+        <div class="field">
+          <div class="field-label">Base de Atendimento <span class="req">*</span></div>
+          <select id="selBase" disabled>
+            <option value="">Selecione a CIA primeiro</option>
+          </select>
+          <input type="text" id="inputBaseAtend" placeholder="Ex: GRU, BSB, REC" style="display:none;" maxlength="7" disabled>
+          <div class="field-error" id="errBaseAtend">Use A-Z, hífen, 3–7 caracteres</div>
+        </div>
+        <div class="field">
+          <div class="field-label">Number (Voo) <span class="req">*</span></div>
+          <input type="text" id="inputNumber" placeholder="Ex: 1234, 800-801, XYNC10" disabled maxlength="20">
+          <div class="field-error" id="errNumber">Use A-Z, 0-9 e hífen. Sem espaços.</div>
+        </div>
+        <div class="field">
+          <div class="field-label">Base de Destino <span class="req">*</span></div>
+          <div id="wrapBaseDest">
+            <select id="selBaseDest" disabled><option value="">—</option></select>
+            <input type="text" id="inputBaseDest" placeholder="Ex: GRU ou GRU-BSB" style="display:none;" maxlength="7" disabled>
+            <div class="field-error" id="errBaseDest">Use A-Z, hífen, 3–7 caracteres</div>
+          </div>
+        </div>
+        <div class="field">
+          <div class="field-label">Classificação <span class="req">*</span></div>
+          <select id="selClassif" disabled>
+            <option value="">Selecione a Base e Destino primeiro</option>
+          </select>
+        </div>
+      </div>
+      <!-- TITULO -->
+      <div class="sidebar-section">
+        <div class="section-label">03 · Título / Descrição <span class="auto-badge" style="font-family:var(--font-mono);font-size:9.5px;padding:1px 5px;background:var(--accent-dim);color:var(--accent);border-radius:3px;letter-spacing:.5px;">AUTO</span></div>
+        <div class="titulo-display empty" id="tituloDisplay">Preencha os campos acima...</div>
+      </div>
+      <!-- DATA HORA -->
+      <div class="sidebar-section">
+        <div class="section-label">04 · SLA Data &amp; Hora</div>
+        <div class="row-2">
+          <div class="field">
+            <div class="field-label">Data <span class="req">*</span></div>
+            <input type="date" id="inputData">
+          </div>
+          <div class="field">
+            <div class="field-label">Hora <span class="req">*</span></div>
+            <input type="time" id="inputHora">
+          </div>
+        </div>
+      </div>
+      <!-- SUPERVISOR -->
+      <div class="sidebar-section">
+        <div class="section-label">05 · Responsabilidade</div>
+        <div class="field">
+          <div class="field-label">Supervisor <span class="req">*</span></div>
+          <select id="selSupervisor" disabled>
+            <option value="">Selecione a CIA primeiro</option>
+          </select>
+        </div>
+        <div class="field">
+          <div class="field-label">Setor Responsável <span class="auto-badge">AUTO</span></div>
+          <div class="auto-field empty" id="autoSetor">—</div>
+        </div>
+      </div>
+      <!-- SERVIÇOS -->
+      <div class="sidebar-section" style="flex:1;">
+        <div class="section-label">06 · Serviços Prestados
+          <span class="info-icon" data-tip="O SLA é calculado automaticamente: chegadas iniciam no horário informado, partidas iniciam antes dele.">i</span>
+        </div>
+        <div class="servicos-list" id="servicosList"></div>
+        <button class="btn-add-svc" id="btnAddSvc" disabled>
+          <span style="font-size:16px;line-height:1;">+</span> Adicionar serviço
+        </button>
+      </div>
+      <!-- FOOTER ADD ROW -->
+      <div class="sidebar-footer">
+        <button class="btn-add-row" id="btnAddRow" disabled>
+          ✈ Adicionar voo ao upload
+        </button>
+      </div>
+    </aside>
+    <!-- ═══════════ MAIN PANEL ═══════════ -->
+    <div class="main-panel">
+      <!-- TOOLBAR -->
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <span class="toolbar-title">Preview</span>
+          <span class="rows-pill" id="rowsPill">0 linhas</span>
+        </div>
+        <button class="btn btn-danger-ghost" id="btnClear">🗑 Limpar</button>
+        <button class="btn btn-export" id="btnExport" disabled>↓ Exportar Excel</button>
+      </div>
+      <!-- PREVIEW -->
+      <div class="preview-wrap" id="previewWrap">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">✈</div>
+          <h3>Nenhum voo adicionado</h3>
+          <p>Preencha o formulário na barra lateral e clique em "Adicionar voo ao upload"</p>
+        </div>
+        <div id="cardsWrap" style="display:none;">
+          <div class="cards-grid" id="cardsGrid"></div>
+        </div>
+      </div>
+      <!-- STATUS BAR -->
+      <div class="status-bar">
+        <div class="ticker-wrap">
+          <div class="ticker-track" id="tickerTrack"></div>
+        </div>
+        <div class="status-right">
+          <div class="status-dot" id="statusDot"></div>
+          <span id="statusText">Conectando...</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- MODAL CLEAR -->
+<div class="modal-overlay" id="modalClear">
+  <div class="modal">
+    <h2>Limpar todas as linhas?</h2>
+    <p>Esta ação remove todas as <strong id="modalCount">0</strong> linhas do preview. Não pode ser desfeita.</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnModalCancel">Cancelar</button>
+      <button class="btn" style="background:var(--danger);color:#fff;" id="btnModalConfirm">Limpar tudo</button>
+    </div>
+  </div>
+</div>
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+<script>
+// ════════════════════════════════════════════════════════
+//  VERSÃO DO APLICATIVO — incrementar a cada release
+// ════════════════════════════════════════════════════════
+const APP_VERSION = '1.1.0';
+// ════════════════════════════════════════════════════════
+//  CONFIG GITHUB
+// ════════════════════════════════════════════════════════
+const GITHUB_USER  = '';
+const GITHUB_REPO  = '';
+const GITHUB_TOKEN = '';
+// ════════════════════════════════════════════════════════
+//  COLUNAS DO UPLOAD MAESTRO (ordem exata)
+// ════════════════════════════════════════════════════════
+let FIXED_COLS = [];
+let SVC_COLS = [];
+let ALL_COLS = [];
+let SLA_COLS = [];
+// ════════════════════════════════════════════════════════
+//  SLA HELPERS
+// ════════════════════════════════════════════════════════
+// Fallback quando a chave não existe em nenhum dos dois JSONs de SLA.
+// Upload nunca fica "cego": se for chegada, é 0 por definição; senão, -240.
+// Contratual sempre usa -240 como duração de referência (nunca 0 — é dado comercial).
+const SLA_FALLBACK_PARTIDA = -240;
+
+// unidade|base_atend|base_dest|tipo_atend|servico — mesma normalização usada no índice de duplicidade
+function buildSlaKey(unidadeKey, baseAtend, baseDest, classif, svcLabel) {
+  return `${unidadeKey}|${baseAtend}|${baseDest}|${classif}|${svcLabel}`;
+}
+// Hífen no destino OU "CHEGADA" na classificação/tipo de atendimento
+function isChegada(baseDest, classif) {
+  const dest = String(baseDest || '').toUpperCase();
+  const cls = String(classif || '').toUpperCase();
+  return dest.includes('-') || cls.includes('CHEGADA');
+}
+// Resolve {sla_upload, sla_contratual, origem} para uma chave, seguindo a precedência:
+// manual (chave exata) → programado (chave exata) → [chegada detectada] upload=0 → fallback -240
+function resolveSla(unidadeKey, baseAtend, baseDest, classif, svcLabel) {
+  const key = buildSlaKey(unidadeKey, baseAtend, baseDest, classif, svcLabel);
+  const manual = DB.sla_manual?.chaves?.[key];
+  if (manual) return { sla_upload: manual.sla_upload, sla_contratual: manual.sla_contratual, origem: 'manual' };
+  const prog = DB.sla_programado?.chaves?.[key];
+  if (prog) return { sla_upload: prog.sla_upload, sla_contratual: prog.sla_contratual, origem: 'programado' };
+  if (isChegada(baseDest, classif)) {
+    return { sla_upload: 0, sla_contratual: Math.abs(SLA_FALLBACK_PARTIDA), origem: 'fallback_chegada' };
+  }
+  return { sla_upload: SLA_FALLBACK_PARTIDA, sla_contratual: Math.abs(SLA_FALLBACK_PARTIDA), origem: 'fallback' };
+}
+// Minutos → texto legível ("4h", "1h30", "45min")
+function minutosParaTexto(min) {
+  const m = Math.abs(min);
+  const h = Math.floor(m / 60);
+  const r = m % 60;
+  if (h === 0) return `${r}min`;
+  if (r === 0) return `${h}h`;
+  return `${h}h${String(r).padStart(2, '0')}`;
+}
+// Monta a legenda dinâmica exibida abaixo do valor de SLA
+function buildSlaLegend(slaUpload, slaContratual) {
+  if (slaUpload === 0) {
+    return `Chegada · início imediato à hora informada · duração estimada ${minutosParaTexto(slaContratual)}`;
+  }
+  return `Partida · início ${minutosParaTexto(slaUpload)} antes da hora informada`;
+}
+// Monta o HTML do campo AUTO de SLA (mesmo padrão visual do Setor Responsável)
+function buildSlaAutoField(unidadeKey, baseAtend, baseDest, classif, svcLabel) {
+  if (!svcLabel) {
+    return `<div class="sla-auto-field pendente"><div class="sla-auto-value">—</div><div class="sla-auto-legend">Selecione o serviço</div></div>`;
+  }
+  const r = resolveSla(unidadeKey, baseAtend, baseDest, classif, svcLabel);
+  const legend = buildSlaLegend(r.sla_upload, r.sla_contratual);
+  return `<div class="sla-auto-field" data-upload="${r.sla_upload}" data-contratual="${r.sla_contratual}">
+    <div class="sla-auto-value">${r.sla_upload}</div>
+    <div class="sla-auto-legend">${escapeHtml(legend)}</div>
+  </div>`;
+}
+function buildCols() {
+  FIXED_COLS = DB.colunas?.fixed_cols || FIXED_COLS;
+  SVC_COLS = [];
+  DB.servicos.forEach(s => {
+    SVC_COLS.push(s.label);
+    SVC_COLS.push('Responsavel ' + s.label);
+  });
+  ALL_COLS = [...FIXED_COLS, ...SVC_COLS];
+  SLA_COLS = ['TÍTULO', ...SVC_COLS.filter(c => !c.startsWith('Responsavel'))];
+}
+// ════════════════════════════════════════════════════════
+//  STATE
+// ════════════════════════════════════════════════════════
+let DB = { config: null, colaboradores: [], supervisores: [], servicos: [], colunas: null, sla_programado: null, sla_manual: null, cias: {}, malhaIndex: {} };
+let rows = [];
+let currentCiaData = null;
+// ════════════════════════════════════════════════════════
+//  DOM REFS
+// ════════════════════════════════════════════════════════
+const $ = id => document.getElementById(id);
+const selCia       = $('selCia');
+const selSupervisor= $('selSupervisor');
+const autoSetor    = $('autoSetor');
+const selBase      = $('selBase');
+const inputBaseAtend = $('inputBaseAtend');
+const selClassif   = $('selClassif');
+const selBaseDest  = $('selBaseDest');
+const inputBaseDest= $('inputBaseDest');
+const inputNumber  = $('inputNumber');
+const tituloDisplay= $('tituloDisplay');
+const inputData    = $('inputData');
+const inputHora    = $('inputHora');
+const servicosList = $('servicosList');
+const btnAddSvc    = $('btnAddSvc');
+const btnAddRow    = $('btnAddRow');
+const btnExport    = $('btnExport');
+const btnClear     = $('btnClear');
+const emptyState   = $('emptyState');
+const cardsWrap    = $('cardsWrap');
+const cardsGrid    = $('cardsGrid');
+const rowsPill     = $('rowsPill');
+const statusDot    = $('statusDot');
+const toast        = $('toast');
+const modalClear   = $('modalClear');
+// ════════════════════════════════════════════════════════
+//  THEME
+// ════════════════════════════════════════════════════════
+const btnTheme = $('btnTheme');
+let isDark = true;
+btnTheme.addEventListener('click', () => {
+  isDark = !isDark;
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+  btnTheme.textContent = isDark ? '🌙' : '☀️';
+});
+// ════════════════════════════════════════════════════════
+//  ESCAPE HELPERS
+// ════════════════════════════════════════════════════════
+function escapeHtml(str) {
+  return String(str ?? '').replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+function escapeAttr(str) { return escapeHtml(str); }
+// ════════════════════════════════════════════════════════
+//  LOAD DATA — GitHub API
+// ════════════════════════════════════════════════════════
+async function fetchGitHub(filename) {
+  const url = `https://api.github.com/repos/${GITHUB_USER}/${GITHUB_REPO}/contents/${filename}`;
+  let res;
+  try {
+    res = await fetch(url, {
+      method: 'GET', mode: 'cors',
+      headers: {
+        'Authorization': `Bearer ${GITHUB_TOKEN}`,
+        'Accept': 'application/vnd.github.v3.raw',
+        'X-Requested-With': 'XMLHttpRequest'
+      }
+    });
+  } catch (networkErr) {
+    throw new Error(`Sem conexão ao buscar ${filename}. Verifique sua internet.`);
+  }
+  if (res.status === 401) throw new Error(`Token inválido ou expirado (401).`);
+  if (res.status === 403) throw new Error(`Acesso negado ao repositório (403).`);
+  if (res.status === 404) throw new Error(`Arquivo não encontrado: ${filename} (404).`);
+  if (!res.ok) throw new Error(`Erro ${res.status} ao buscar ${filename}.`);
+  return res.json();
+}
+// ════════════════════════════════════════════════════════
+//  CHECAGEM DE VERSÃO — roda antes de tudo, fail-open
+// ════════════════════════════════════════════════════════
+function compareVersions(a, b) {
+  const pa = String(a).split('.').map(Number);
+  const pb = String(b).split('.').map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const na = pa[i] || 0, nb = pb[i] || 0;
+    if (na !== nb) return na - nb;
+  }
+  return 0;
+}
+async function checkVersion() {
+  try {
+    const v = await fetchGitHub('versao.json');
+    if (v && v.versao_minima && compareVersions(APP_VERSION, v.versao_minima) < 0) {
+      renderVersionError(v);
+      return false;
+    }
+  } catch (e) {
+    // versao.json ausente ou erro de rede — não bloqueia o uso (fail-open)
+  }
+  return true;
+}
+function renderVersionError(v) {
+  const msg = v.mensagem || 'Sua versão do Upload Maestro está desatualizada.';
+  const linkHtml = v.sharepoint_url
+    ? `<a href="${escapeAttr(v.sharepoint_url)}" class="version-error-link" target="_blank" rel="noopener">Abrir pasta do SharePoint</a>`
+    : '';
+  document.body.innerHTML = `
+    <div class="version-error">
+      <div class="version-error-badge">TM</div>
+      <h1>Nova versão disponível</h1>
+      <p>${escapeHtml(msg)}</p>
+      ${linkHtml}
+      <div class="version-error-meta">Versão local: ${escapeHtml(APP_VERSION)} · Versão exigida: ${escapeHtml(v.versao_minima)}</div>
+    </div>`;
+}
+// ════════════════════════════════════════════════════════
+//  ÍNDICE DE MALHA HISTÓRICA (duplicidade externa)
+// ════════════════════════════════════════════════════════
+function getMonthPair() {
+  const now = new Date();
+  let ano = now.getFullYear(), mes = now.getMonth() + 1;
+  let anoAnt = ano, mesAnt = mes - 1;
+  if (mesAnt === 0) { mesAnt = 12; anoAnt = ano - 1; }
+  return { ano, mes, anoAnt, mesAnt };
+}
+function buildMalhaIndex(data) {
+  const map = new Map();
+  (data.registros || []).forEach(r => {
+    const key = `${(r.unidade || '').trim().toUpperCase()}|${r.base_atend}|${r.base_dest}|${r.tipo_atend}|${r.data}`;
+    if (!map.has(key)) map.set(key, []);
+    map.get(key).push({ hora: r.hora, servico: r.servico });
+  });
+  return map;
+}
+// Busca e indexa o JSON de um mês, com cache em DB.malhaIndex. Nunca rejeita.
+async function ensureMalhaMonth(ano, mes) {
+  const key = `${ano}_${String(mes).padStart(2, '0')}`;
+  if (DB.malhaIndex[key] !== undefined) return DB.malhaIndex[key];
+  try {
+    const data = await fetchGitHub(`malha_lancada_${key}.json`);
+    const idx = buildMalhaIndex(data);
+    DB.malhaIndex[key] = idx;
+    return idx;
+  } catch (e) {
+    DB.malhaIndex[key] = null; // marcado como tentado e ausente — evita refetch
+    return null;
+  }
+}
+function horaToMin(hhmm) {
+  const [h, m] = String(hhmm).split(':').map(Number);
+  return h * 60 + (m || 0);
+}
+function checkExternal(row, servico) {
+  const [ano, mes] = row['_dataISO'].split('-').map(Number);
+  const monthKey = `${ano}_${String(mes).padStart(2, '0')}`;
+  const idx = DB.malhaIndex[monthKey];
+  if (!idx) return false;
+  const key = `${row['_unidadeKey']}|${row['_baseAtend']}|${row['_baseDest']}|${row['_classif']}|${row['_dataISO']}`;
+  const candidates = idx.get(key);
+  if (!candidates) return false;
+  const rowMin = horaToMin(row['_horaISO']);
+  return candidates.some(c => c.servico === servico && Math.abs(horaToMin(c.hora) - rowMin) <= 60);
+}
+// ════════════════════════════════════════════════════════
+//  DUPLICIDADE DE SESSÃO + CONSOLIDAÇÃO (recalcula do zero sempre)
+// ════════════════════════════════════════════════════════
+function computeDuplicates() {
+  const dup = rows.map(() => ({ hasAny: false, services: {} }));
+  // Externa: por serviço, contra o(s) JSON(s) histórico(s) já em cache
+  rows.forEach((row, i) => {
+    SVC_COLS.forEach(col => {
+      if (col.startsWith('Responsavel')) return;
+      const val = row[col];
+      if (val === '' || val === undefined) return;
+      if (checkExternal(row, col)) {
+        dup[i].services[col] = dup[i].services[col] || { external: false, sessionWith: [] };
+        dup[i].services[col].external = true;
+        dup[i].hasAny = true;
+      }
+    });
+  });
+  // Sessão: compara todos os cards atuais entre si (grupos de 2+)
+  for (let i = 0; i < rows.length; i++) {
+    for (let j = i + 1; j < rows.length; j++) {
+      const a = rows[i], b = rows[j];
+      if (a['_unidadeKey'] !== b['_unidadeKey']) continue;
+      if (a['_baseAtend'] !== b['_baseAtend']) continue;
+      if (a['_baseDest'] !== b['_baseDest']) continue;
+      if (a['_classif'] !== b['_classif']) continue;
+      if (a['_dataISO'] !== b['_dataISO']) continue;
+      if (Math.abs(horaToMin(a['_horaISO']) - horaToMin(b['_horaISO'])) > 60) continue;
+      SVC_COLS.forEach(col => {
+        if (col.startsWith('Responsavel')) return;
+        const va = a[col], vb = b[col];
+        if (va === '' || va === undefined || vb === '' || vb === undefined) return;
+        dup[i].services[col] = dup[i].services[col] || { external: false, sessionWith: [] };
+        dup[i].services[col].sessionWith.push({ idx: j, titulo: b['TÍTULO'] });
+        dup[i].hasAny = true;
+        dup[j].services[col] = dup[j].services[col] || { external: false, sessionWith: [] };
+        dup[j].services[col].sessionWith.push({ idx: i, titulo: a['TÍTULO'] });
+        dup[j].hasAny = true;
+      });
+    }
+  }
+  return dup;
+}
+function buildTooltip(sd) {
+  const parts = [];
+  if (sd.external) parts.push('Possível duplicidade externa: verifique no sistema antes de lançar.');
+  if (sd.sessionWith.length) {
+    const refs = sd.sessionWith.map(s => `#${s.idx + 1}`).join(', ');
+    parts.push(`Duplicado com o card ${refs} — considere excluir um dos dois.`);
+  }
+  return parts.join(' ');
+}
+// ════════════════════════════════════════════════════════
+//  LOAD ALL
+// ════════════════════════════════════════════════════════
+async function loadAll() {
+  statusDot.className = 'status-dot loading';
+  $('statusText').textContent = 'Verificando versão...';
+  const versionOk = await checkVersion();
+  if (!versionOk) return; // tela de erro já assumiu o body
+  $('statusText').textContent = 'Conectando ao GitHub...';
+  try {
+    const { ano, mes, anoAnt, mesAnt } = getMonthPair();
+    const [config, colaboradores, supervisores, servicos, avisos, colunas, sla_programado, sla_manual] = await Promise.all([
+      fetchGitHub('config.json'),
+      fetchGitHub('colaboradores.json'),
+      fetchGitHub('supervisores.json'),
+      fetchGitHub('servicos.json'),
+      fetchGitHub('avisos.json').catch(() => []),
+      fetchGitHub('colunas.json'),
+      fetchGitHub('sla_malha_programada.json').catch(() => null),
+      fetchGitHub('sla_malha_manual.json').catch(() => null),
+      ensureMalhaMonth(ano, mes),
+      ensureMalhaMonth(anoAnt, mesAnt),
+    ]);
+    DB.config = config; DB.colaboradores = colaboradores;
+    DB.supervisores = supervisores; DB.servicos = servicos;
+    DB.colunas = colunas;
+    DB.sla_programado = sla_programado;
+    DB.sla_manual = sla_manual;
+    const allArquivos = [...new Set(config.unidades.flatMap(u => u.arquivos))];
+    const results = await Promise.all(allArquivos.map(a => fetchGitHub(a).then(d => ({ a, d }))));
+    results.forEach(({ a, d }) => { DB.cias[a] = d; });
+    onDataReady(avisos);
+  } catch (err) {
+    statusDot.className = 'status-dot error';
+    $('statusText').textContent = 'Erro ao carregar dados';
+    showToast('⚠ Erro ao buscar dados: ' + err.message, 'error');
+    $('loadingOverlay').classList.add('hidden');
+  }
+}
+function onDataReady(avisos) {
+  selCia.innerHTML = '<option value="">Selecione a unidade de gestão...</option>';
+  for (const u of DB.config.unidades) {
+    const opt = document.createElement('option');
+    opt.value = u.id; opt.textContent = u.label;
+    selCia.appendChild(opt);
+  }
+  statusDot.className = 'status-dot';
+  $('statusText').textContent = 'Dados carregados';
+  buildCols();
+  const track = $('tickerTrack');
+  if (avisos && avisos.length > 0) {
+    track.textContent = avisos.map(a => {
+      const txt = a.texto || a.text || String(a);
+      const d = a.data || a.date || '';
+      return d ? `${txt}  (${d})` : txt;
+    }).join('          ·          ');
+    track.style.display = '';
+  } else {
+    track.style.display = 'none';
+  }
+  $('loadingOverlay').classList.add('hidden');
+  showToast('✓ Dados carregados com sucesso', 'success');
+}
+// ════════════════════════════════════════════════════════
+//  CASCADE SELECTS
+// ════════════════════════════════════════════════════════
+selCia.addEventListener('change', function() {
+  const unidadeId = this.value;
+  resetFrom('cia');
+  if (!unidadeId) return;
+  const unidadeCfg = DB.config.unidades.find(u => u.id === unidadeId);
+  if (!unidadeCfg) return;
+  const todasRotas = unidadeCfg.arquivos.flatMap(arq => {
+    const d = DB.cias[arq];
+    return d ? d.rotas.map(r => ({ ...r, _destino_tipo: d.destino_tipo })) : [];
+  });
+  currentCiaData = { unidade: unidadeCfg.label, rotas: todasRotas, _isOndemand: unidadeCfg.id === 'ondemand' };
+  const sups = currentCiaData._isOndemand
+    ? DB.supervisores
+    : DB.supervisores.filter(s => s.unidades.some(u => u.unidade === unidadeCfg.label));
+  selSupervisor.innerHTML = '<option value="">Selecione o supervisor...</option>';
+  sups.forEach(s => {
+    const unidadeEntry = s.unidades.find(u => u.unidade === unidadeCfg.label);
+    const opt = document.createElement('option');
+    opt.value = s.responsavel;
+    opt.dataset.setor = currentCiaData._isOndemand
+      ? (s.setor_ondemand || 'Setor Virtual')
+      : (unidadeEntry?.setor || '');
+    opt.textContent = s.responsavel;
+    selSupervisor.appendChild(opt);
+  });
+  selSupervisor.disabled = false;
+  if (unidadeCfg.id === 'ondemand') {
+    selBase.style.display = 'none';
+    inputBaseAtend.style.display = '';
+    inputBaseAtend.disabled = false;
+    inputBaseAtend.value = '';
+    const ciaFile = unidadeCfg.arquivos[0];
+    const ciaObj = DB.cias[ciaFile];
+    const subs = ciaObj?.subtipos || [];
+    selClassif.innerHTML = '<option value="">Selecione o tipo...</option>';
+    subs.forEach(s => {
+      const opt = document.createElement('option'); opt.value = s.classificacao; opt.textContent = s.label;
+      selClassif.appendChild(opt);
+    });
+    selClassif.disabled = false;
+    selBaseDest.style.display = 'none';
+    inputBaseDest.style.display = '';
+    inputBaseDest.disabled = false;
+    inputBaseDest.value = '';
+    inputNumber.disabled = false;
+  } else {
+    selBase.style.display = '';
+    inputBaseAtend.style.display = 'none';
+    inputBaseAtend.disabled = true;
+    const bases = [...new Set(todasRotas.map(r => r.base_atend))].sort();
+    selBase.innerHTML = '<option value="">Selecione a base...</option>';
+    bases.forEach(b => {
+      const opt = document.createElement('option'); opt.value = b; opt.textContent = b;
+      selBase.appendChild(opt);
+    });
+    selBase.disabled = false;
+  }
+});
+selSupervisor.addEventListener('change', function() {
+  const opt = this.options[this.selectedIndex];
+  if (currentCiaData?._isOndemand) {
+    const supEntry = DB.supervisores.find(s => s.responsavel === this.value);
+    setAuto(autoSetor, supEntry?.setor_ondemand || 'Setor Virtual');
+  } else {
+    setAuto(autoSetor, opt?.dataset.setor || null);
+  }
+  updateTitulo(); updateAddBtn();
+});
+selBase.addEventListener('change', function() {
+  const base = this.value;
+  resetFrom('base');
+  if (!base || !currentCiaData) return;
+  inputNumber.disabled = false;
+  const rotasFiltradas = currentCiaData.rotas.filter(r => r.base_atend === base);
+  const tipoDestino = rotasFiltradas.every(r => r._destino_tipo === 'select') ? 'select' : 'input';
+  if (tipoDestino === 'select') {
+    const destinos = [...new Set(rotasFiltradas.map(r => r.base_dest).filter(Boolean))].sort();
+    selBaseDest.style.display = ''; inputBaseDest.style.display = 'none';
+    selBaseDest.innerHTML = '<option value="">Selecione o destino...</option>';
+    destinos.forEach(d => {
+      const opt = document.createElement('option'); opt.value = d; opt.textContent = d;
+      selBaseDest.appendChild(opt);
+    });
+    selBaseDest.disabled = false;
+  } else {
+    selBaseDest.style.display = 'none'; inputBaseDest.style.display = '';
+    inputBaseDest.disabled = false; inputBaseDest.value = '';
+    inputBaseDest.placeholder = 'Ex: GRU ou GRU-BSB';
+  }
+  updateTitulo(); updateAddBtn();
+});
+selBaseDest.addEventListener('change', function() {
+  const base = inputBaseAtend.style.display !== 'none'
+    ? inputBaseAtend.value.trim()
+    : selBase.value;
+  const dest = this.value;
+  resetFrom('destino');
+  if (!dest || !currentCiaData) return;
+  if (currentCiaData._isOndemand) { updateTitulo(); updateAddBtn(); return; }
+  const classifs = [...new Set(
+    currentCiaData.rotas.filter(r => r.base_atend === base && r.base_dest === dest).map(r => r.classificacao)
+  )].sort();
+  selClassif.innerHTML = '<option value="">Selecione a classificação...</option>';
+  classifs.forEach(c => {
+    const opt = document.createElement('option'); opt.value = c; opt.textContent = c;
+    selClassif.appendChild(opt);
+  });
+  selClassif.disabled = false;
+  highlightMatchingClassifs(dest);
+  updateTitulo(); updateAddBtn();
+});
+selClassif.addEventListener('change', function() {
+  if (this.value) { servicosList.innerHTML = ''; btnAddSvc.disabled = false; }
+  else { btnAddSvc.disabled = true; }
+  updateTitulo(); updateAddBtn();
+});
+inputBaseDest.addEventListener('input', function() {
+  let val = this.value.toUpperCase().replace(/[^A-Z\-]/g, '');
+  if (val.length > 7) val = val.slice(0, 7);
+  this.value = val;
+  const err = $('errBaseDest');
+  const valid = /^[A-Z]{3}(-[A-Z]{3})?$/.test(val) || val.length === 0;
+  err.classList.toggle('show', !valid && val.length > 0);
+  this.classList.toggle('invalid', !valid && val.length > 0);
+  if (valid && val.length >= 3 && currentCiaData) {
+    if (!currentCiaData._isOndemand) {
+      const base = inputBaseAtend.style.display !== 'none'
+        ? inputBaseAtend.value.trim()
+        : selBase.value;
+      const classifs = [...new Set(
+        currentCiaData.rotas.filter(r => r.base_atend === base).map(r => r.classificacao)
+      )].sort();
+      selClassif.innerHTML = '<option value="">Selecione a classificação...</option>';
+      classifs.forEach(c => {
+        const opt = document.createElement('option'); opt.value = c; opt.textContent = c;
+        selClassif.appendChild(opt);
+      });
+      selClassif.disabled = false;
+      highlightMatchingClassifs(val);
+    }
+  } else if (val.length < 3) {
+    if (!currentCiaData || currentCiaData._isOndemand !== true) {
+      selClassif.innerHTML = '<option value="">Preencha o destino primeiro</option>';
+      selClassif.disabled = true;
+    }
+    }
+  updateTitulo(); updateAddBtn();
+});
+inputBaseAtend.addEventListener('input', function() {
+  let val = this.value.toUpperCase().replace(/[^A-Z\-]/g, '');
+  if (val.length > 7) val = val.slice(0, 7);
+  this.value = val;
+  const err = $('errBaseAtend');
+  const valid = /^[A-Z]{3}(-[A-Z]{3})?$/.test(val) || val.length === 0;
+  err.classList.toggle('show', !valid && val.length > 0);
+  this.classList.toggle('invalid', !valid && val.length > 0);
+  updateTitulo(); updateAddBtn();
+});
+inputNumber.addEventListener('input', function() {
+  let val = this.value.toUpperCase().replace(/[^A-Z0-9\-]/g, '');
+  this.value = val;
+  const err = $('errNumber');
+  const valid = /^[A-Z0-9][A-Z0-9\-]*$/.test(val) || val.length === 0;
+  err.classList.toggle('show', !valid && val.length > 0);
+  this.classList.toggle('invalid', !valid && val.length > 0);
+  updateTitulo();
+  updateAddBtn();
+});
+inputData.addEventListener('change', updateAddBtn);
+inputHora.addEventListener('change', updateAddBtn);
+// ════════════════════════════════════════════════════════
+//  AUTO FIELDS
+// ════════════════════════════════════════════════════════
+function setAuto(el, value) {
+  if (value) {
+    el.textContent = value;
+    el.classList.remove('empty');
+  } else {
+    el.textContent = '—';
+    el.classList.add('empty');
+  }
+}
+// ════════════════════════════════════════════════════════
+//  CLASSIF HIGHLIGHT
+// ════════════════════════════════════════════════════════
+function highlightMatchingClassifs(dest) {
+  Array.from(selClassif.options).forEach(o => {
+    if (o.text.startsWith('🟡 ')) o.text = o.text.slice(3);
+  });
+  if (!dest || dest.length < 3 || !currentCiaData) return;
+  const destUpper = dest.toUpperCase();
+  const matched = new Set(
+    currentCiaData.rotas
+      .filter(r => {
+        const bd = (r.base_dest || '').toUpperCase();
+        return bd === destUpper || bd.includes(destUpper) || destUpper.includes(bd.replace('-', ''));
+      })
+      .map(r => r.classificacao)
+  );
+  if (matched.size === 0) return;
+  Array.from(selClassif.options).forEach(opt => {
+    if (matched.has(opt.value)) {
+      opt.text = '🟡 ' + opt.text;
+    }
+  });
+}
+function getTituloValue() {
+  const base = inputBaseAtend.style.display !== 'none'
+    ? inputBaseAtend.value.trim()
+    : selBase.value;
+  const number = inputNumber.value.trim();
+  const dest = selBaseDest.style.display !== 'none'
+    ? selBaseDest.value
+    : inputBaseDest.value.trim();
+  const classif = selClassif.value;
+  if (!base || !dest || !classif) return null;
+  const num = number || 'XXXXX';
+  return `${base}_${num}_${dest}_${classif}`;
+}
+// Contexto de rota atual — usado para resolver a chave de SLA de cada serviço
+function getCurrentRouteContext() {
+  const unidade = currentCiaData
+    ? (currentCiaData._isOndemand ? 'Administração' : currentCiaData.unidade)
+    : '';
+  const base = inputBaseAtend.style.display !== 'none'
+    ? inputBaseAtend.value.trim()
+    : selBase.value;
+  const dest = selBaseDest.style.display !== 'none'
+    ? selBaseDest.value
+    : inputBaseDest.value.trim();
+  const classif = selClassif.value;
+  return { unidadeKey: unidade.trim().toUpperCase(), base, dest, classif };
+}
+function updateTitulo() {
+  const t = getTituloValue();
+  if (t) {
+    tituloDisplay.textContent = t;
+    tituloDisplay.classList.remove('empty');
+  } else {
+    tituloDisplay.textContent = 'Preencha os campos acima...';
+    tituloDisplay.classList.add('empty');
+  }
+}
+// ════════════════════════════════════════════════════════
+//  APAC SEARCH COMPONENT
+// ════════════════════════════════════════════════════════
+function createApacSearch(container, currentValue) {
+  const names = DB.colaboradores;
+  let selected = currentValue || '';
+  let focusedIdx = -1;
+  container.innerHTML = `
+    <div class="apac-wrap" tabindex="-1">
+      <input type="text" class="apac-input ${selected ? 'selected' : ''}"
+        placeholder="Selecione..."
+        value="${selected}"
+        autocomplete="off"
+        spellcheck="false">
+      <span class="apac-arrow">▾</span>
+      <div class="apac-dropdown"></div>
+    </div>
+  `;
+  const wrap = container.querySelector('.apac-wrap');
+  const input = container.querySelector('.apac-input');
+  const dropdown = container.querySelector('.apac-dropdown');
+  function getFiltered(q) {
+    if (!q) return names;
+    const ql = q.toLowerCase();
+    return names.filter(n => n.toLowerCase().includes(ql));
+  }
+  function renderList(q) {
+    const filtered = getFiltered(q);
+    focusedIdx = -1;
+    if (filtered.length === 0) {
+      dropdown.innerHTML = '<div class="apac-empty">Nenhum resultado</div>';
+    } else {
+      dropdown.innerHTML = filtered.map((n, i) =>
+        `<div class="apac-option${n === selected ? ' selected-opt' : ''}" data-value="${n}" data-idx="${i}">${n}</div>`
+      ).join('');
+      dropdown.querySelectorAll('.apac-option').forEach(opt => {
+        opt.addEventListener('mousedown', e => {
+          e.preventDefault();
+          selectName(opt.dataset.value);
+        });
+      });
+    }
+  }
+  function openDropdown() {
+    renderList(input.value);
+    dropdown.classList.add('open');
+    wrap.classList.add('open');
+    const sel = dropdown.querySelector('.selected-opt');
+    if (sel) sel.scrollIntoView({ block: 'nearest' });
+  }
+  function closeDropdown() {
+    dropdown.classList.remove('open');
+    wrap.classList.remove('open');
+    focusedIdx = -1;
+    if (!names.includes(input.value)) {
+      input.value = selected;
+    }
+  }
+  function selectName(name) {
+    selected = name;
+    input.value = name;
+    input.classList.add('selected');
+    closeDropdown();
+    container.dataset.value = name;
+    updateAddBtn();
+  }
+  input.addEventListener('focus', () => openDropdown());
+  input.addEventListener('input', () => {
+    renderList(input.value);
+    if (!dropdown.classList.contains('open')) openDropdown();
+  });
+  input.addEventListener('blur', () => setTimeout(closeDropdown, 150));
+  input.addEventListener('keydown', e => {
+    const opts = dropdown.querySelectorAll('.apac-option');
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      focusedIdx = Math.min(focusedIdx + 1, opts.length - 1);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      focusedIdx = Math.max(focusedIdx - 1, 0);
+    } else if (e.key === 'Enter' && focusedIdx >= 0) {
+      e.preventDefault();
+      if (opts[focusedIdx]) selectName(opts[focusedIdx].dataset.value);
+    } else if (e.key === 'Escape') {
+      closeDropdown();
+    }
+    opts.forEach((o, i) => o.classList.toggle('focused', i === focusedIdx));
+    if (focusedIdx >= 0 && opts[focusedIdx]) {
+      opts[focusedIdx].scrollIntoView({ block: 'nearest' });
+    }
+  });
+  container.getValue = () => selected;
+  return container;
+}
+function addServicoItem(svcLabel = '', apac = '', locked = false) {
+  const item = document.createElement('div');
+  item.className = 'servico-item' + (locked ? ' locked' : '');
+  const svcOptions = DB.servicos.map(s =>
+    `<option value="${s.label}" ${s.label === svcLabel ? 'selected' : ''}>${s.label}</option>`
+  ).join('');
+  const ctx = getCurrentRouteContext();
+  const slaFieldHtml = buildSlaAutoField(ctx.unidadeKey, ctx.base, ctx.dest, ctx.classif, svcLabel);
+  item.innerHTML = `
+    <div class="servico-item-row">
+      <div>
+        <div class="field-label">Serviço</div>
+        <select class="svc-select" ${locked ? 'disabled' : ''}>
+          <option value="">Selecione...</option>
+          ${svcOptions}
+        </select>
+      </div>
+      <div>
+        <div class="field-label">Colaborador (APAC)</div>
+        <div class="apac-container" data-value="${apac}"></div>
+      </div>
+    </div>
+    <div class="sla-wrap">
+      <div class="field" style="flex:1;">
+        <div class="field-label">SLA <span class="auto-badge">AUTO</span></div>
+        ${slaFieldHtml}
+      </div>
+      <button class="btn-remove-svc" ${locked ? 'disabled style="opacity:.2;cursor:not-allowed"' : ''} title="Remover serviço">✕</button>
+    </div>
+  `;
+  if (!locked) {
+    createApacSearch(item.querySelector('.apac-container'), apac);
+  } else {
+    item.querySelector('.apac-container').textContent = apac;
+  }
+  item.querySelector('.svc-select')?.addEventListener('change', function() {
+    const slaWrap = item.querySelector('.sla-wrap .field');
+    const c = getCurrentRouteContext();
+    const newSlaHtml = buildSlaAutoField(c.unidadeKey, c.base, c.dest, c.classif, this.value);
+    slaWrap.innerHTML = '<div class="field-label">SLA <span class="auto-badge">AUTO</span></div>' + newSlaHtml;
+    updateAddBtn();
+  });
+  item.querySelector('.btn-remove-svc').addEventListener('click', () => {
+    item.remove();
+    updateAddBtn();
+  });
+  servicosList.appendChild(item);
+  updateAddBtn();
+}
+btnAddSvc.addEventListener('click', () => addServicoItem());
+// ════════════════════════════════════════════════════════
+//  VALIDATION & ADD ROW
+// ════════════════════════════════════════════════════════
+function updateAddBtn() {
+  const base = inputBaseAtend.style.display !== 'none'
+    ? inputBaseAtend.value.trim()
+    : selBase.value;
+  const number = inputNumber.value.trim();
+  const dest = selBaseDest.style.display !== 'none' ? selBaseDest.value : inputBaseDest.value.trim();
+  const classif = selClassif.value;
+  const supervisor = selSupervisor.value;
+  const data = inputData.value;
+  const hora = inputHora.value;
+  const destValid = dest.length >= 3;
+  const numberValid = number.length > 0 && /^[A-Z0-9][A-Z0-9\-]*$/.test(number);
+  const ok = selCia.value && base && numberValid && destValid && classif && supervisor && data && hora;
+  btnAddRow.disabled = !ok;
+}
+btnAddRow.addEventListener('click', addRow);
+async function addRow() {
+  const unidade = currentCiaData._isOndemand ? 'Administração' : currentCiaData.unidade;
+  const supervisor = selSupervisor.value;
+  const setor = autoSetor.classList.contains('empty') ? '' : autoSetor.textContent;
+  const base = inputBaseAtend.style.display !== 'none'
+    ? inputBaseAtend.value.trim()
+    : selBase.value;
+  const classif = selClassif.value;
+  const dest = selBaseDest.style.display !== 'none' ? selBaseDest.value : inputBaseDest.value.trim();
+  const number = inputNumber.value.trim();
+  const titulo = `${base}_${number}_${dest}_${classif}`;
+  const data = formatDateBR(inputData.value);
+  const hora = formatHoraAMPM(inputHora.value);
+  const dataISO = inputData.value;
+  const horaISO = inputHora.value;
+  const svcItems = servicosList.querySelectorAll('.servico-item');
+  const servicoData = {};
+  svcItems.forEach(item => {
+    const svcLabel = item.querySelector('.svc-select').value;
+    const apacContainer = item.querySelector('.apac-container');
+    const apac = apacContainer?.getValue ? apacContainer.getValue() : (apacContainer?.dataset.value || '');
+    const slaField = item.querySelector('.sla-auto-field');
+    const slaUpload = slaField ? parseInt(slaField.dataset.upload, 10) : SLA_FALLBACK_PARTIDA;
+    const slaContratual = slaField ? parseInt(slaField.dataset.contratual, 10) : Math.abs(SLA_FALLBACK_PARTIDA);
+    if (svcLabel) {
+      servicoData[svcLabel] = { apac, sla: slaUpload, contratual: slaContratual };
+    }
+  });
+  // Garante que o índice histórico do mês da data lançada está disponível
+  // (mês atual/anterior já vêm pré-carregados; qualquer outro mês é buscado aqui sob demanda)
+  const [anoRow, mesRow] = dataISO.split('-').map(Number);
+  await ensureMalhaMonth(anoRow, mesRow);
+  const row = {
+    'EMPRESA': DB.config.campos_fixos.EMPRESA,
+    'UNIDADE DE GESTÃO': unidade,
+    'EXECUTOR': DB.config.campos_fixos.EXECUTOR,
+    'SETOR RESPONSÁVEL': setor,
+    'RESPONSÁVEL': supervisor,
+    'CATEGORIA ': DB.config.campos_fixos.CATEGORIA,
+    'PRIORIDADE': DB.config.campos_fixos.PRIORIDADE,
+    'TÍTULO': titulo,
+    'DESCRIÇÃO': titulo,
+    'DISCIPLINA': DB.config.campos_fixos.DISCIPLINA,
+    'GRUPO DE SERVIÇO': DB.config.campos_fixos.GRUPO_SERVICO,
+    'SERVIÇO': DB.config.campos_fixos.SERVICO,
+    'SITE': '',
+    'SLA DATA': data,
+    'SLA HORA': hora,
+    '_dataISO': dataISO,
+    '_horaISO': horaISO,
+    // Campos ocultos usados só para checagem de duplicidade (não vão para o Excel)
+    '_unidadeKey': unidade.trim().toUpperCase(),
+    '_baseAtend': base,
+    '_baseDest': dest,
+    '_classif': classif,
+  };
+  SVC_COLS.forEach(col => { row[col] = ''; });
+  Object.entries(servicoData).forEach(([svcLabel, { apac, sla, contratual }]) => {
+    if (row.hasOwnProperty(svcLabel)) {
+      row[svcLabel] = sla;
+      row['Responsavel ' + svcLabel] = apac;
+      row['_contratual_' + svcLabel] = contratual;
+    }
+  });
+  row['_ciaId'] = selCia.value;
+  rows.push(row);
+  renderTable();
+  showToast(`✓ Adicionado: ${titulo}`, 'success');
+  resetForNext();
+}
+function formatDateBR(isoDate) {
+  if (!isoDate) return '';
+  const [y, m, d] = isoDate.split('-');
+  return `${d}/${m}/${y}`;
+}
+function formatHoraAMPM(horaISO) {
+  if (!horaISO) return '';
+  const [hStr, mStr] = horaISO.split(':');
+  let h = parseInt(hStr, 10);
+  const m = mStr || '00';
+  const period = h >= 12 ? 'PM' : 'AM';
+  if (h === 0) h = 12;
+  else if (h > 12) h = h - 12;
+  return `${h}:${m}:00 ${period}`;
+}
+function isoToExcelDate(isoDate) {
+  if (!isoDate) return '';
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const date = new Date(Date.UTC(y, m - 1, d));
+  const excelEpoch = new Date(Date.UTC(1899, 11, 30));
+  const serial = Math.round((date - excelEpoch) / 86400000);
+  return serial;
+}
+function isoToExcelTime(horaISO) {
+  if (!horaISO) return '';
+  const [hStr, mStr] = horaISO.split(':');
+  const h = parseInt(hStr, 10);
+  const m = parseInt(mStr || '0', 10);
+  return (h * 60 + m) / 1440;
+}
+// ════════════════════════════════════════════════════════
+//  RESET
+// ════════════════════════════════════════════════════════
+function resetFrom(level) {
+  if (level === 'cia') {
+    selSupervisor.innerHTML = '<option value="">Selecione o supervisor...</option>';
+    selSupervisor.disabled = true;
+    setAuto(autoSetor, null);
+    selBase.innerHTML = '<option value="">Selecione a CIA primeiro</option>';
+    selBase.disabled = true;
+    selBase.style.display = '';
+    inputBaseAtend.value = ''; inputBaseAtend.disabled = true; inputBaseAtend.style.display = 'none';
+    inputNumber.value = ''; inputNumber.disabled = true;
+    selBaseDest.innerHTML = '<option value="">—</option>'; selBaseDest.disabled = true;
+    inputBaseDest.value = ''; inputBaseDest.disabled = true;
+    selClassif.innerHTML = '<option value="">Selecione a Base e Destino primeiro</option>';
+    selClassif.disabled = true;
+    servicosList.innerHTML = ''; btnAddSvc.disabled = true;
+  } else if (level === 'base') {
+    inputNumber.value = ''; inputNumber.disabled = true;
+    selBaseDest.innerHTML = '<option value="">—</option>'; selBaseDest.disabled = true;
+    inputBaseDest.value = ''; inputBaseDest.disabled = true;
+    selClassif.innerHTML = '<option value="">Selecione a Base e Destino primeiro</option>';
+    selClassif.disabled = true;
+    servicosList.innerHTML = ''; btnAddSvc.disabled = true;
+  } else if (level === 'destino') {
+    if (!currentCiaData || currentCiaData._isOndemand !== true) {
+      selClassif.innerHTML = '<option value="">Selecione a classificação...</option>';
+      selClassif.disabled = true;
+    }
+    servicosList.innerHTML = ''; btnAddSvc.disabled = true;
+  }
+  updateTitulo(); updateAddBtn();
+}
+function resetForNext() {
+  if (currentCiaData?._isOndemand) {
+    inputBaseAtend.value = '';
+  } else {
+    selBase.value = '';
+    if (currentCiaData?.rotas?.length > 0) {
+      const bases = [...new Set(currentCiaData.rotas.map(r => r.base_atend))].sort();
+      selBase.innerHTML = '<option value="">Selecione a base...</option>';
+      bases.forEach(b => {
+        const opt = document.createElement('option');
+        opt.value = b; opt.textContent = b;
+        selBase.appendChild(opt);
+      });
+      selBase.disabled = false;
+    } else {
+      selBase.innerHTML = '<option value="">Selecione a base...</option>';
+      selBase.disabled = false;
+    }
+  }
+  inputNumber.value = ''; inputNumber.disabled = true;
+  selBaseDest.style.display = '';
+  inputBaseDest.style.display = 'none';
+  selBaseDest.innerHTML = '<option value="">—</option>'; selBaseDest.disabled = true;
+  inputBaseDest.value = ''; inputBaseDest.disabled = true;
+  selClassif.innerHTML = '<option value="">Selecione a Base e Destino primeiro</option>';
+  selClassif.disabled = true;
+  inputData.value = ''; inputHora.value = '';
+  servicosList.innerHTML = ''; btnAddSvc.disabled = true;
+  updateTitulo(); updateAddBtn();
+}
+// ════════════════════════════════════════════════════════
+//  EDIT ROW — carrega linha de volta no formulário
+// ════════════════════════════════════════════════════════
+function editRow(idx) {
+  const row = rows[idx];
+  if (!row) return;
+  rows.splice(idx, 1);
+  renderTable();
+  const titulo = row['TÍTULO'] || '';
+  const parts = titulo.split('_');
+  if (parts.length < 4) { showToast('Não foi possível restaurar esta linha', 'error'); return; }
+  const base   = parts[0];
+  const number = parts[1];
+  const dest   = parts[2];
+  const classif = parts.slice(3).join('_');
+  const unidadeCfg = row['_ciaId']
+    ? DB.config.unidades.find(u => u.id === row['_ciaId'])
+    : DB.config.unidades.find(u => u.label === row['UNIDADE DE GESTÃO']);
+  if (!unidadeCfg) { showToast('CIA não encontrada para edição', 'error'); return; }
+  selCia.value = unidadeCfg.id;
+  selCia.dispatchEvent(new Event('change'));
+  setTimeout(() => {
+    const supEntry = DB.supervisores.find(s => s.responsavel === row['RESPONSÁVEL']);
+    if (supEntry) {
+      selSupervisor.value = row['RESPONSÁVEL'];
+      if (unidadeCfg.id === 'ondemand') {
+        setAuto(autoSetor, supEntry.setor_ondemand || 'Setor Virtual');
+      } else {
+        const unidadeEntry = supEntry.unidades.find(u => u.unidade === row['UNIDADE DE GESTÃO']);
+        setAuto(autoSetor, unidadeEntry?.setor || row['SETOR RESPONSÁVEL']);
+      }
+    }
+    if (unidadeCfg.id === 'ondemand') {
+      inputBaseAtend.value = base;
+      inputBaseAtend.dispatchEvent(new Event('input'));
+    } else {
+      selBase.value = base;
+      selBase.dispatchEvent(new Event('change'));
+    }
+    setTimeout(() => {
+      inputNumber.value = number;
+      inputNumber.disabled = false;
+      if (inputBaseDest.style.display !== 'none') {
+        inputBaseDest.value = dest;
+        inputBaseDest.dispatchEvent(new Event('input'));
+      } else {
+        selBaseDest.value = dest;
+        selBaseDest.dispatchEvent(new Event('change'));
+      }
+      setTimeout(() => {
+        selClassif.value = classif;
+        selClassif.dispatchEvent(new Event('change'));
+        setTimeout(() => {
+          if (row['_dataISO']) inputData.value = row['_dataISO'];
+          if (row['_horaISO']) inputHora.value = row['_horaISO'];
+          servicosList.innerHTML = '';
+          SVC_COLS.forEach(col => {
+            if (!col.startsWith('Responsavel') && row[col] !== undefined && row[col] !== '') {
+              const respCol = 'Responsavel ' + col;
+              addServicoItem(col, row[respCol] || '', false);
+            }
+          });
+          updateTitulo();
+          updateAddBtn();
+          showToast(`✎ Editando: ${titulo}`, '');
+        }, 120);
+      }, 120);
+    }, 120);
+  }, 200);
+  document.querySelector('.sidebar').scrollTop = 0;
+}
+// ════════════════════════════════════════════════════════
+//  RENDER CARDS
+// ════════════════════════════════════════════════════════
+function renderTable() {
+  if (rows.length === 0) {
+    emptyState.style.display = 'flex';
+    cardsWrap.style.display = 'none';
+    btnExport.disabled = true;
+    rowsPill.textContent = '0 linhas';
+    return;
+  }
+  emptyState.style.display = 'none';
+  cardsWrap.style.display = 'block';
+  btnExport.disabled = false;
+  rowsPill.textContent = `${rows.length} linha${rows.length > 1 ? 's' : ''}`;
+  const dup = computeDuplicates();
+  cardsGrid.innerHTML = rows.map((row, i) => {
+    const d = dup[i];
+    const cardCls = 'card' + (d.hasAny ? ' has-dup' : '');
+    const flaggedCount = Object.keys(d.services).length;
+    const svcRows = SVC_COLS.filter(c => !c.startsWith('Responsavel') && row[c] !== '' && row[c] !== undefined);
+    const svcHtml = svcRows.map(svc => {
+      const resp = row['Responsavel ' + svc] || '';
+      const sd = d.services[svc];
+      const isDup = !!sd;
+      const tip = isDup ? buildTooltip(sd) : '';
+      return `
+        <div class="svc-row${isDup ? ' svc-dup' : ''}"${isDup ? ` data-tip="${escapeAttr(tip)}"` : ''}>
+          <div>
+            <div class="svc-name">${escapeHtml(svc)}</div>
+            <div class="svc-resp">${escapeHtml(resp)}</div>
+          </div>
+          <div class="svc-sla">${escapeHtml(row[svc])}</div>
+        </div>`;
+    }).join('');
+    const titleTip = d.hasAny
+      ? `${flaggedCount} serviço${flaggedCount > 1 ? 's' : ''} com possível duplicidade — veja em vermelho abaixo.`
+      : '';
+    return `
+      <div class="${cardCls}">
+        <div class="card-head">
+          <div class="card-title-wrap">
+            <div class="card-title">${escapeHtml(row['TÍTULO'])}</div>
+            ${d.hasAny ? `<span class="dup-icon" data-tip="${escapeAttr(titleTip)}">!</span>` : ''}
+          </div>
+          <div class="card-actions">
+            <button class="btn-edit-row" data-i="${i}" title="Editar linha">✎</button>
+            <button class="btn-del-row" data-i="${i}" title="Remover linha">✕</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div><span class="info-label">Unidade</span><span class="info-val">${escapeHtml(row['UNIDADE DE GESTÃO'])}</span></div>
+          <div><span class="info-label">Responsável</span><span class="info-val info-resp">${escapeHtml(row['RESPONSÁVEL'])}</span></div>
+          <div><span class="info-label">Data</span><span class="info-val">${escapeHtml(row['SLA DATA'])}</span></div>
+          <div><span class="info-label">Hora</span><span class="info-val">${escapeHtml(row['SLA HORA'])}</span></div>
+        </div>
+        <div class="card-svc">
+          <div class="svc-header">Serviços · ${svcRows.length}</div>
+          <div class="svc-list">${svcHtml}</div>
+        </div>
+      </div>`;
+  }).join('');
+  cardsGrid.querySelectorAll('.btn-del-row').forEach(btn => {
+    btn.addEventListener('click', function() {
+      rows.splice(parseInt(this.dataset.i), 1);
+      renderTable();
+      showToast('Linha removida', '');
+    });
+  });
+  cardsGrid.querySelectorAll('.btn-edit-row').forEach(btn => {
+    btn.addEventListener('click', function() {
+      editRow(parseInt(this.dataset.i));
+    });
+  });
+}
+// ════════════════════════════════════════════════════════
+//  CLEAR
+// ════════════════════════════════════════════════════════
+btnClear.addEventListener('click', () => {
+  if (!rows.length) return;
+  $('modalCount').textContent = rows.length;
+  modalClear.classList.add('open');
+});
+$('btnModalCancel').addEventListener('click', () => modalClear.classList.remove('open'));
+$('btnModalConfirm').addEventListener('click', () => {
+  rows = [];
+  renderTable();
+  modalClear.classList.remove('open');
+  showToast('Preview limpo', '');
+});
+// ════════════════════════════════════════════════════════
+//  EXPORT EXCEL
+// ════════════════════════════════════════════════════════
+btnExport.addEventListener('click', exportExcel);
+function exportExcel() {
+  if (!rows.length) return;
+  const wb = XLSX.utils.book_new();
+  const ws1Data = [ALL_COLS];
+  rows.forEach(row => {
+    const rowData = ALL_COLS.map(c => {
+      if (c === 'SLA DATA') return isoToExcelDate(row['_dataISO']);
+      if (c === 'SLA HORA') return isoToExcelTime(row['_horaISO']);
+      return row[c] !== undefined ? row[c] : '';
+    });
+    ws1Data.push(rowData);
+  });
+  const ws1 = XLSX.utils.aoa_to_sheet(ws1Data);
+  ws1['!cols'] = ALL_COLS.map(c => {
+    if (c === 'TÍTULO' || c === 'DESCRIÇÃO') return { wch: 40 };
+    if (c.startsWith('Responsavel') || c === 'RESPONSÁVEL') return { wch: 32 };
+    if (c === 'UNIDADE DE GESTÃO') return { wch: 36 };
+    return { wch: 20 };
+  });
+  const dateColIdx = ALL_COLS.indexOf('SLA DATA');
+  const timeColIdx = ALL_COLS.indexOf('SLA HORA');
+  const dateColLetter = XLSX.utils.encode_col(dateColIdx);
+  const timeColLetter = XLSX.utils.encode_col(timeColIdx);
+  rows.forEach((_, i) => {
+    const rowNum = i + 2;
+    const dateCell = ws1[`${dateColLetter}${rowNum}`];
+    if (dateCell) {
+      dateCell.t = 'n';
+      dateCell.z = 'DD/MM/YYYY';
+    }
+    const timeCell = ws1[`${timeColLetter}${rowNum}`];
+    if (timeCell) {
+      timeCell.t = 'n';
+      timeCell.z = 'h:mm:ss AM/PM';
+    }
+  });
+  XLSX.utils.book_append_sheet(wb, ws1, 'UPLOAD');
+  const titulosVistos = new Set();
+  const slaRows = [];
+  rows.forEach(row => {
+    const titulo = row['TÍTULO'];
+    if (!titulosVistos.has(titulo)) {
+      titulosVistos.add(titulo);
+      slaRows.push(row);
+    }
+  });
+  const slaCols = SLA_COLS;
+  const ws2 = XLSX.utils.aoa_to_sheet([
+    [],
+    [],
+    ['', ...slaCols],
+    ...slaRows.map(row => [
+      '',
+      ...slaCols.map(c => {
+        if (c === 'TÍTULO') return row[c] || '';
+        const contratual = row['_contratual_' + c];
+        return typeof contratual === 'number' ? contratual : '';
+      })
+    ])
+  ]);
+  ws2['!cols'] = [{ wch: 2 }, { wch: 40 }, ...slaCols.slice(1).map(() => ({ wch: 22 }))];
+  XLSX.utils.book_append_sheet(wb, ws2, 'SLA contratual');
+  const date = new Date();
+  const ds = `${date.getFullYear()}${String(date.getMonth()+1).padStart(2,'0')}${String(date.getDate()).padStart(2,'0')}`;
+  const ts = `${String(date.getHours()).padStart(2,'0')}${String(date.getMinutes()).padStart(2,'0')}${String(date.getSeconds()).padStart(2,'0')}`;
+  const filename = `UPLOAD_MAESTRO_${ds}_${ts}.xlsx`;
+  XLSX.writeFile(wb, filename);
+  showToast(`✓ ${filename} · ${rows.length} linha${rows.length>1?'s':''} · ${titulosVistos.size} títulos únicos na SLA`, 'success');
+}
+// ════════════════════════════════════════════════════════
+//  TOAST
+// ════════════════════════════════════════════════════════
+let toastTimer;
+function showToast(msg, type = '') {
+  toast.textContent = msg;
+  toast.className = 'toast show' + (type ? ' ' + type : '');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.className = 'toast', 3500);
+}
+// ════════════════════════════════════════════════════════
+//  ONBEFOREUNLOAD
+// ════════════════════════════════════════════════════════
+window.addEventListener('beforeunload', function(e) {
+  if (rows.length > 0) {
+    e.preventDefault();
+    e.returnValue = '';
+  }
+});
+// ════════════════════════════════════════════════════════
+//  INIT
+// ════════════════════════════════════════════════════════
+renderTable();
+loadAll();
+</script>
+</body>
+</html>

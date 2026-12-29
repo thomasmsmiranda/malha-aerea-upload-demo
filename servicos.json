@@ -1,0 +1,164 @@
+[
+  {
+    "id": "acesso_rampa_1",
+    "label": "Controle de Acesso Rampa 1",
+    "grupo": "Controle de Acesso Rampa",
+    "slots_max": 4
+  },
+  {
+    "id": "acesso_rampa_2",
+    "label": "Controle de Acesso Rampa 2",
+    "grupo": "Controle de Acesso Rampa",
+    "slots_max": 4
+  },
+  {
+    "id": "acesso_rampa_3",
+    "label": "Controle de Acesso Rampa 3",
+    "grupo": "Controle de Acesso Rampa",
+    "slots_max": 4
+  },
+  {
+    "id": "acesso_rampa_4",
+    "label": "Controle de Acesso Rampa 4",
+    "grupo": "Controle de Acesso Rampa",
+    "slots_max": 4
+  },
+  {
+    "id": "acesso_porta_1",
+    "label": "Controle de Acesso Porta 1",
+    "grupo": "Controle de Acesso Porta",
+    "slots_max": 2
+  },
+  {
+    "id": "acesso_porta_2",
+    "label": "Controle de Acesso Porta 2",
+    "grupo": "Controle de Acesso Porta",
+    "slots_max": 2
+  },
+  {
+    "id": "aeronave_1",
+    "label": "Inspeção em Aeronave 1",
+    "grupo": "Inspeção em Aeronave",
+    "slots_max": 4
+  },
+  {
+    "id": "aeronave_2",
+    "label": "Inspeção em Aeronave 2",
+    "grupo": "Inspeção em Aeronave",
+    "slots_max": 4
+  },
+  {
+    "id": "aeronave_3",
+    "label": "Inspeção em Aeronave 3",
+    "grupo": "Inspeção em Aeronave",
+    "slots_max": 4
+  },
+  {
+    "id": "aeronave_4",
+    "label": "Inspeção em Aeronave 4",
+    "grupo": "Inspeção em Aeronave",
+    "slots_max": 4
+  },
+  {
+    "id": "triagem_1",
+    "label": "Triagem Bagagens 1",
+    "grupo": "Triagem Bagagens",
+    "slots_max": 2
+  },
+  {
+    "id": "triagem_2",
+    "label": "Triagem Bagagens 2",
+    "grupo": "Triagem Bagagens",
+    "slots_max": 2
+  },
+  {
+    "id": "insp_bagagens",
+    "label": "Inspeção Bagagens",
+    "grupo": "Inspeção Bagagens",
+    "slots_max": 1
+  },
+  {
+    "id": "insp_cargas",
+    "label": "Inspeção Cargas",
+    "grupo": "Inspeção Cargas",
+    "slots_max": 1
+  },
+  {
+    "id": "prot_cargas",
+    "label": "Proteção Cargas",
+    "grupo": "Proteção Cargas",
+    "slots_max": 1
+  },
+  {
+    "id": "profiler_1",
+    "label": "Profiler 1",
+    "grupo": "Profiler",
+    "slots_max": 4
+  },
+  {
+    "id": "profiler_2",
+    "label": "Profiler 2",
+    "grupo": "Profiler",
+    "slots_max": 4
+  },
+  {
+    "id": "profiler_3",
+    "label": "Profiler 3",
+    "grupo": "Profiler",
+    "slots_max": 4
+  },
+  {
+    "id": "profiler_4",
+    "label": "Profiler 4",
+    "grupo": "Profiler",
+    "slots_max": 4
+  },
+  {
+    "id": "selectee_1",
+    "label": "Selectee 1",
+    "grupo": "Selectee",
+    "slots_max": 3
+  },
+  {
+    "id": "selectee_2",
+    "label": "Selectee 2",
+    "grupo": "Selectee",
+    "slots_max": 3
+  },
+  {
+    "id": "selectee_3",
+    "label": "Selectee 3",
+    "grupo": "Selectee",
+    "slots_max": 3
+  },
+  {
+    "id": "catering",
+    "label": "Catering",
+    "grupo": "Catering",
+    "slots_max": 1
+  },
+  {
+    "id": "gris",
+    "label": "GRIS",
+    "grupo": "GRIS",
+    "slots_max": 1
+  },
+  {
+    "id": "gris_pernoite",
+    "label": "GRIS + Pernoite",
+    "grupo": "GRIS + Pernoite",
+    "slots_max": 1
+  },
+  {
+    "id": "insp_conecta",
+    "label": "Inspeção Conecta",
+    "grupo": "Inspeção Conecta",
+    "slots_max": 1
+  },
+  {
+    "id": "lider",
+    "label": "Líder",
+    "grupo": "Líder",
+    "slots_max": 1
+  }
+]

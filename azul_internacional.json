@@ -1,0 +1,133 @@
+{
+  "cia": "azul_internacional",
+  "label": "AZUL INTERNACIONAL",
+  "unidade": "AZUL Linhas Aéreas - AZUL Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "select",
+  "rotas": [
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "8720",
+      "base_dest": "FLL",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Inspeção em Aeronave 1": -120,
+        "Triagem Bagagens 1": -180,
+        "Selectee 1": -120,
+        "Catering": -180
+      }
+    },
+    {
+      "base_atend": "BPS",
+      "number_sugerido": "",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+      {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "FLL",
+      "classificacao": "TECA",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "MVD",
+      "classificacao": "TECA",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "MAD",
+      "classificacao": "TECA",
+      "servicos_sugeridos": {}
+    },
+              {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "OPO",
+      "classificacao": "TECA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "8000",
+      "base_dest": "MAD",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -60,
+        "Controle de Acesso Porta 2": -60,
+        "Inspeção em Aeronave 1": -60,
+        "Inspeção em Aeronave 2": -60,
+        "Inspeção em Aeronave 3": -60,
+        "Inspeção em Aeronave 4": -60,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "8760",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Inspeção em Aeronave 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9521",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Inspeção em Aeronave 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9522",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Inspeção em Aeronave 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "8002",
+      "base_dest": "OPO",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -60,
+        "Controle de Acesso Porta 2": -60,
+        "Inspeção em Aeronave 1": -60,
+        "Inspeção em Aeronave 2": -60,
+        "Inspeção em Aeronave 3": -60,
+        "Inspeção em Aeronave 4": -60,
+        "Triagem Bagagens 1": -180
+      }
+    }
+  ]
+}

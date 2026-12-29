@@ -1,0 +1,87 @@
+{
+  "padrao": [
+    -60,
+    -120,
+    -180,
+    -240
+  ],
+  "comentario": "travado:true = apenas select, sem input livre. travado:false = select + opção Outro (input manual). por_servico sobrepõe o padrão da CIA.",
+  "cias": {
+    "azul_conecta": {
+      "travado": true,
+      "valores": [
+        -60
+      ],
+      "comentario": "AZUL CONECTA sempre -60, sem exceção"
+    },
+    "azul_internacional": {
+      "travado": false,
+      "valores": [
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    },
+    "copa": {
+      "travado": false,
+      "valores": [
+        -60,
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    },
+    "gol_varredura": {
+      "travado": false,
+      "valores": [
+        -60,
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    },
+    "gol_internacional": {
+      "travado": false,
+      "valores": [
+        -60,
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    },
+    "gol_meli": {
+      "travado": false,
+      "valores": [
+        -60,
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    },
+    "latam": {
+      "travado": false,
+      "valores": [
+        -60,
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    },
+    "ondemand": {
+      "travado": false,
+      "valores": [
+        -60,
+        -120,
+        -180,
+        -240
+      ],
+      "por_servico": {}
+    }
+  }
+}

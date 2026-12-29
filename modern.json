@@ -1,0 +1,17 @@
+{
+  "cia": "modern",
+  "label": "MODERN",
+  "unidade": "MODERN Logistics - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "input",
+  "comentario": "Destino livre — validação: A-Z maiúsculo + hífen, máx 7 caracteres (ex: GRU, BSB-CGH)",
+  "rotas": [
+    {
+      "base_atend": "SSA",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "CARGUEIRO",
+      "servicos_sugeridos": {}
+    }
+  ]
+}

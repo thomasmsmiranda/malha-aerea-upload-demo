@@ -1,0 +1,26 @@
+{
+  "cia": "ondemand",
+  "label": "ON DEMAND",
+  "unidade": "Administração",
+  "modo": "aberto",
+  "destino_tipo": "input",
+  "comentario": "Atendimentos extras fora dos contratos regulares. Base atendimento, destino e number são input livre.",
+  "subtipos": [
+    {
+      "id": "ondemand_dnata",
+      "label": "On Demand - Dnata",
+      "classificacao": "ONDEMAND DNATA"
+    },
+    {
+      "id": "ondemand_azul",
+      "label": "On Demand - Azul",
+      "classificacao": "ONDEMAND AZUL"
+    },
+    {
+      "id": "ondemand_latam_cargo",
+      "label": "On Demand - LATAM Cargo",
+      "classificacao": "ONDEMAND LATAM CARGO"
+    }
+  ],
+  "rotas": []
+}

@@ -1,0 +1,2004 @@
+{
+  "cia": "gol_varredura",
+  "label": "GOL VARREDURA",
+  "unidade": "GOL Linhas Aéreas - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "input",
+  "comentario": "Destino livre — validação: A-Z maiúsculo + hífen, máx 7 caracteres (ex: GRU, BSB-CGH)",
+  "rotas": [
+    {
+      "base_atend": "AJU",
+      "number_sugerido": "2003",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "AJU",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "AJU",
+      "number_sugerido": "",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "2009",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "1519",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "BPS",
+      "number_sugerido": "",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BPS",
+      "number_sugerido": "",
+      "base_dest": "CNF",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "8242",
+      "base_dest": "BOG",
+      "classificacao": "TECA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "AJU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1501",
+      "base_dest": "AJU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "ARU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "BPS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1505",
+      "base_dest": "BPS-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1503",
+      "base_dest": "BPS-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1419",
+      "base_dest": "BSB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1417",
+      "base_dest": "BSB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1409",
+      "base_dest": "BSB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1411",
+      "base_dest": "BSB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1405",
+      "base_dest": "BSB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1403",
+      "base_dest": "BSB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "BYO-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "CGB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1425",
+      "base_dest": "CGB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1427",
+      "base_dest": "CGR-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "CLV",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "CNF",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1321",
+      "base_dest": "CNF-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1309",
+      "base_dest": "CNF-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1319",
+      "base_dest": "CNF-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1317",
+      "base_dest": "CNF-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1315",
+      "base_dest": "CNF-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "CWB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1119",
+      "base_dest": "CWB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1105",
+      "base_dest": "CWB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1117",
+      "base_dest": "CWB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "CXJ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1245",
+      "base_dest": "CXJ-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "EEA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "EEA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "FLN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1261",
+      "base_dest": "FLN-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1263",
+      "base_dest": "FLN-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1257",
+      "base_dest": "FLN-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1259",
+      "base_dest": "FLN-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1513",
+      "base_dest": "FOR-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1511",
+      "base_dest": "FOR-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "GEL",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "2163",
+      "base_dest": "GEL-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1451",
+      "base_dest": "GIG-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1447",
+      "base_dest": "GIG-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1452",
+      "base_dest": "GIG-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1445",
+      "base_dest": "GIG-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "GIN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "GYD",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "GYN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1439",
+      "base_dest": "GYN-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1437",
+      "base_dest": "GYN-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "IGU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1123",
+      "base_dest": "IGU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "IOS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1529",
+      "base_dest": "IOS-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "IZA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "JOI",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1201",
+      "base_dest": "JOI-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1203",
+      "base_dest": "JOI-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "JPA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1533",
+      "base_dest": "JPA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "LDB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1207",
+      "base_dest": "LDB-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "LN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "MCZ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1547",
+      "base_dest": "MCZ-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1541",
+      "base_dest": "MCZ-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1137",
+      "base_dest": "MGF-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1329",
+      "base_dest": "MOC-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1265",
+      "base_dest": "NAT-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "NVT",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1219",
+      "base_dest": "NVT-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1221",
+      "base_dest": "NVT-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1217",
+      "base_dest": "NVT-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "PDA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "2135",
+      "base_dest": "PET-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "POA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1287",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1285",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1277",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1279",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1283",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1281",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1275",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1271",
+      "base_dest": "POA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "RAO",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1339",
+      "base_dest": "RAO-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "REC",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1619",
+      "base_dest": "REC-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1617",
+      "base_dest": "REC-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1615",
+      "base_dest": "REC-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "SBS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "SDI",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "SDU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1045",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1047",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1041",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1039",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1035",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1027",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1043",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1009",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1017",
+      "base_dest": "SDU-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "SJP",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1369",
+      "base_dest": "SJP-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1371",
+      "base_dest": "SJP-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "SPU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1639",
+      "base_dest": "SSA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1637",
+      "base_dest": "SSA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1635",
+      "base_dest": "SSA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1629",
+      "base_dest": "SSA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1627",
+      "base_dest": "SSA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1631",
+      "base_dest": "SSA-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "UDI-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "",
+      "base_dest": "VIX",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1651",
+      "base_dest": "VIX-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "CGH",
+      "number_sugerido": "1349",
+      "base_dest": "VIX-CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": 240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "7602",
+      "base_dest": "AEP",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "1773",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "1511",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "1513",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "2059",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "2057",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "1559",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "1995",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "1993",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "AJU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "BEL",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "BPS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CAC",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CCS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CGB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CGR",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CNF",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CWB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "FEN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "FLN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "FOR",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GYN",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GZS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "IGU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "IOS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "JDO",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "JJD",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "JPA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "MAO",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "MCZ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "MDZ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "MGF",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "NAT",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "OPS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PDP",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PFB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PNZ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "POA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "REC",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "SLZ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "THE",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "VDC",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "VIX",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "VVI",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "XAP",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "1431",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "1433",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "2061",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "1495",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "JOI",
+      "number_sugerido": "1201",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "1781",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "",
+      "base_dest": "CNH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "2073",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "",
+      "base_dest": "SAS",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "LDB",
+      "number_sugerido": "1209",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "1900",
+      "base_dest": "BVB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "2035",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "",
+      "base_dest": "PVH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "1784",
+      "base_dest": "RBR",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "1709",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "1541",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "1343",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "2081",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "1673",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "",
+      "base_dest": "MCZ",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "1549",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "1969",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "1681",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "1677",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "1703",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "1619",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "1613",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "CNF",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9516",
+      "base_dest": "EZE",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "1885",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "1561",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "1925",
+      "base_dest": "SSA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1813",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1805",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1803",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1001",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1003",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1009",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1050",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1045",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1019",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1005",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1025",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1015",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1021",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "SDU",
+      "number_sugerido": "1037",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "UDI",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "UDI",
+      "number_sugerido": "",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "1347",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "1349",
+      "base_dest": "CGH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "1859",
+      "base_dest": "GIG",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "1389",
+      "base_dest": "GRU",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {
+        "Inspeção em Aeronave 1": -240
+      }
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "GRUH",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "NDA",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "VIX-BSB",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+       {
+      "base_atend": "VCP",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+      {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "IGU",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "SSA",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "PET",
+      "number_sugerido": "",
+      "base_dest": "",
+      "classificacao": "VARREDURA",
+      "servicos_sugeridos": {}
+    }
+  ]
+}

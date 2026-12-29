@@ -1,0 +1,13 @@
+{
+  "_comentario": "SLA lançado manualmente — sempre vence sobre o sla_malha_programada.json para a mesma chave. Use para rotas novas, serviços extras ainda não refletidos no histórico, ou correções pontuais. Chave: unidade|base_atend|base_dest|tipo_atend|servico — unidade em maiúsculas, sem espaços nas pontas (mesma normalização usada na checagem de duplicidade). sla_upload: negativo = partida (minutos antes da hora informada), 0 = chegada. sla_contratual: duração real da OS em minutos, sempre positivo — dado comercial, deve seguir à risca o valor informado pelo contrato.",
+  "chaves": {
+    "EXEMPLO GOL LINHAS AÉREAS - GOL VARREDURA BR|GRU|FOR|VARREDURA|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240
+    },
+    "EXEMPLO GOL LINHAS AÉREAS - GOL VARREDURA BR|GRU|FOR-GRU|GOL MELI CHEGADA|Inspeção de Aeronave": {
+      "sla_upload": 0,
+      "sla_contratual": 240
+    }
+  }
+}

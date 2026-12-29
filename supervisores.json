@@ -1,0 +1,310 @@
+[
+  {
+    "responsavel": "Anderson TESTE",
+    "unidades": [
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional GOL Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional COPA Virtual"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Andressa TESTE",
+    "unidades": [
+      {
+        "unidade": "AZUL Linhas Aéreas - AZUL Varredura BR",
+        "setor": "Operacional GOL Virtual"
+      },
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "LATAM Linhas Aéreas - Varredura BR",
+        "setor": "Operacional COPA Virtual Brasília"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Felipe TESTE",
+    "unidades": [
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "LATAM Linhas Aéreas - Varredura BR",
+        "setor": "Operacional COPA Virtual Brasília"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Ronan TESTE",
+    "unidades": [
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Goiania"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Lucas TESTE",
+    "unidades": [
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional AZUL Virtual"
+      },
+         {
+        "unidade": "LATAM Linhas Aéreas - Varredura BR",
+        "setor": "Operacional AZUL Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional AZUL Virtual"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Isa TESTE",
+    "unidades": [
+      {
+        "unidade": "AZUL Linhas Aéreas - AZUL Varredura BR",
+        "setor": "Operacional Confins"
+      },
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional AZUL Virtual"
+      },
+      {
+        "unidade": "LATAM Linhas Aéreas - Varredura BR",
+        "setor": "Operacional AZUL Virtual"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Amanda TESTE",
+    "unidades": [
+      {
+        "unidade": "AZUL Linhas Aéreas - AZUL Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "LATAM Linhas Aéreas - Varredura BR",
+        "setor": "Operacional COPA Virtual Brasília"
+      },
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional LATAM Virtual"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+  {
+    "responsavel": "Mauricio TESTE",
+    "unidades": [
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Operacional GOL Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional AZUL Virtual"
+      },
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "TOTAL Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Administração"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+    {
+    "responsavel": "Matar TESTE",
+    "unidades": [
+      {
+        "unidade": "Cabo Verde Airlines - Varredura BR",
+        "setor": "Operacional Virtual"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+   {
+    "responsavel": "Marcia TESTE",
+    "unidades": [
+      {
+        "unidade": "COPA Linhas Aéreas - Varredura BR",
+        "setor": "Apoio Administrativo Virtual"
+      },
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Setor Virtual"
+      },
+      {
+        "unidade": "LATAM Linhas Aéreas - Varredura BR",
+        "setor": "Operacional Salvador"
+      },
+      {
+        "unidade": "MODERN Logistics - Varredura BR",
+        "setor": "Operacional Virtual"
+      },
+      {
+        "unidade": "Administração",
+        "setor": "Operacional Virtual"
+      }
+    ],
+    "setor_ondemand": "Operacional Virtual"
+  },
+ {
+    "responsavel": "Leandro TESTE",
+    "unidades": [
+      {
+        "unidade": "GOL Linhas Aéreas - Varredura BR",
+        "setor": "Setor Virtual"
+      }]
+ }
+]

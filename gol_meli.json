@@ -1,0 +1,737 @@
+{
+  "cia": "gol_meli",
+  "label": "GOL MELI",
+  "unidade": "GOL Linhas Aéreas - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "input",
+  "comentario": "Destino livre — validação: A-Z maiúsculo + hífen, máx 7 caracteres. GRIS -240 sugerido mas editável.",
+  "rotas": [
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "9610",
+      "base_dest": "MAO",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "",
+      "base_dest": "BSB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "9637",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "9621",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "CGB",
+      "number_sugerido": "9609",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "CGB",
+      "number_sugerido": "9625",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "CGB",
+      "number_sugerido": "9635",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "CGH",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "GIG",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "9618",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "AEP",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9610",
+      "base_dest": "BEL",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "BEL-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9636",
+      "base_dest": "BSB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9620",
+      "base_dest": "BSB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "BSB-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9637",
+      "base_dest": "BSB-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9621",
+      "base_dest": "BSB-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9608",
+      "base_dest": "CGB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9634",
+      "base_dest": "CGB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CGB-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9609",
+      "base_dest": "CGB-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9625",
+      "base_dest": "CGB-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9635",
+      "base_dest": "CGB-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "CNF",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "FOR-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9618",
+      "base_dest": "FOR-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GRU-BSB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GRU-JPA",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GRU-MAO",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GRU-MCZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9600",
+      "base_dest": "GYN",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9625",
+      "base_dest": "GYN",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "GYN-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9601",
+      "base_dest": "GYN-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9624",
+      "base_dest": "JPA",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9639",
+      "base_dest": "JPA",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "JPA-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9607",
+      "base_dest": "JPA-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9628",
+      "base_dest": "MAO",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "MAO-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9629",
+      "base_dest": "MAO-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9610",
+      "base_dest": "MAO-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9626",
+      "base_dest": "MCZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9631",
+      "base_dest": "MCZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "MCZ-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9627",
+      "base_dest": "MCZ-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9604",
+      "base_dest": "POA",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9605",
+      "base_dest": "POA-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9632",
+      "base_dest": "REC",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "REC-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9623",
+      "base_dest": "REC-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9619",
+      "base_dest": "REC-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "SLZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "SLZ-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9603",
+      "base_dest": "SLZ-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9631",
+      "base_dest": "SLZ-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9618",
+      "base_dest": "SSA",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9612",
+      "base_dest": "SSA",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9613",
+      "base_dest": "SSA-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9603",
+      "base_dest": "THE",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "THE-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9639",
+      "base_dest": "THE-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9616",
+      "base_dest": "VIX",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9619",
+      "base_dest": "VIX",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "VIX-GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9617",
+      "base_dest": "VIX-GRU",
+      "classificacao": "GOL MELI CHEGADA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "9625",
+      "base_dest": "CGB",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "9601",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "GYN",
+      "number_sugerido": "",
+      "base_dest": "VIX",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "9607",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "9639",
+      "base_dest": "THE",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "9629",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "9610",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "9627",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "",
+      "base_dest": "GRU-MCZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "9631",
+      "base_dest": "SLZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "POA",
+      "number_sugerido": "9605",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9623",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9619",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "SLZ",
+      "number_sugerido": "9603",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "SLZ",
+      "number_sugerido": "9631",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "SSA",
+      "number_sugerido": "9618",
+      "base_dest": "FOR",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "SSA",
+      "number_sugerido": "9613",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "THE",
+      "number_sugerido": "9639",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "THE",
+      "number_sugerido": "9603",
+      "base_dest": "SLZ",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "9617",
+      "base_dest": "GRU",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "GRU-REC",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "9619",
+      "base_dest": "REC",
+      "classificacao": "GOL MELI",
+      "servicos_sugeridos": {
+        "GRIS": -240
+      }
+    }
+  ]
+}

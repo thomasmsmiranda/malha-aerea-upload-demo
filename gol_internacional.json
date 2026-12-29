@@ -1,0 +1,532 @@
+{
+  "cia": "gol_internacional",
+  "label": "GOL INTERNACIONAL",
+  "unidade": "GOL Linhas Aéreas - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "select",
+  "rotas": [
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "7660",
+      "base_dest": "MIA",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Inspeção em Aeronave 1": -90,
+        "Triagem Bagagens 1": -240,
+        "Profiler 1": -60,
+        "Profiler 2": -60,
+        "Profiler 3": -60,
+        "Profiler 4": -60,
+        "Selectee 1": -90,
+        "Selectee 2": -90,
+        "Catering": -240
+      }
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "7472",
+      "base_dest": "PBM",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "BPS",
+      "number_sugerido": "7220",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "BPS",
+      "number_sugerido": "7492",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "BPS",
+      "number_sugerido": "9494",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "7602",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "LIS",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "7624",
+      "base_dest": "MCO",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Inspeção em Aeronave 1": -90,
+        "Triagem Bagagens 1": -240,
+        "Selectee 1": -90,
+        "Selectee 2": -90,
+        "Catering": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "MIA",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "7208",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7640",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240,
+        "Triagem Bagagens 2": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7642",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7644",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7648",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7480",
+      "base_dest": "ASU",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240,
+        "Triagem Bagagens 2": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7716",
+      "base_dest": "AUA",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "BOG",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7230",
+      "base_dest": "CCS",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7688",
+      "base_dest": "COR",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "9914",
+      "base_dest": "FDF",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7486",
+      "base_dest": "MDZ",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240,
+        "Triagem Bagagens 2": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7630",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240,
+        "Triagem Bagagens 2": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PDP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "",
+      "base_dest": "PJU",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7730",
+      "base_dest": "PUJ",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7678",
+      "base_dest": "ROS",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7726",
+      "base_dest": "ROS",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "GRU",
+      "number_sugerido": "7638",
+      "base_dest": "VVI",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240,
+        "Triagem Bagagens 2": -240
+      }
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "7756",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "JPA",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MAO",
+      "number_sugerido": "",
+      "base_dest": "BOG",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "MCZ",
+      "number_sugerido": "9481",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "7476",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "9485",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "NAT",
+      "number_sugerido": "7628",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "7620",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "7618",
+      "base_dest": "COR",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9516",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "MAD",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "9935",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -240,
+        "Controle de Acesso Porta 1": -240,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "OPO",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "JFK",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "LIS",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {}
+    },
+      {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "ASU",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+          {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+              {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "COR",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+              {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "ROS",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+              {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+              {
+      "base_atend": "GIG",
+      "number_sugerido": "",
+      "base_dest": "MDZ",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+                    },
+                 {
+      "base_atend": "MAO",
+      "number_sugerido": "",
+      "base_dest": "MIA",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {}
+                    }
+  ]
+}

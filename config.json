@@ -1,0 +1,65 @@
+{
+  "campos_fixos": {
+    "EMPRESA": "SECURITY MATRIZ - BSB",
+    "EXECUTOR": "CONTRATO",
+    "CATEGORIA": "MALHA AÉREA",
+    "PRIORIDADE": "ALTA",
+    "DISCIPLINA": "ATENDIMENTO",
+    "GRUPO_SERVICO": "OPERACIONAL",
+    "SERVICO": "OPERADOR AÉREO"
+  },
+  "unidades": [
+    {
+      "id": "azul",
+      "label": "AZUL Linhas Aéreas - AZUL Varredura BR",
+      "arquivos": [
+        "azul_conecta.json",
+        "azul_internacional.json"
+      ]
+    },
+    {
+      "id": "cabo_verde",
+      "label": "Cabo Verde Airlines - Varredura BR",
+      "arquivos": [
+        "cabo_verde.json"
+      ]
+    },
+    {
+      "id": "copa",
+      "label": "COPA Linhas Aéreas - Varredura BR",
+      "arquivos": [
+        "copa.json"
+      ]
+    },
+    {
+      "id": "gol",
+      "label": "GOL Linhas Aéreas - Varredura BR",
+      "arquivos": [
+        "gol_varredura.json",
+        "gol_internacional.json",
+        "gol_meli.json"
+      ]
+    },
+    {
+      "id": "latam",
+      "label": "LATAM Linhas Aéreas - Varredura BR",
+      "arquivos": [
+        "latam.json"
+      ]
+    },
+    {
+      "id": "modern",
+      "label": "MODERN Logistics - Varredura BR",
+      "arquivos": [
+        "modern.json"
+      ]
+    },
+    {
+      "id": "ondemand",
+      "label": "ON DEMAND",
+      "arquivos": [
+        "ondemand.json"
+      ]
+    }
+  ]
+}

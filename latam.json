@@ -1,0 +1,361 @@
+{
+  "cia": "latam",
+  "label": "LATAM",
+  "unidade": "LATAM Linhas Aéreas - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "select",
+  "rotas": [
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "2403",
+      "base_dest": "LIM",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Porta 1": -180
+      }
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "",
+      "base_dest": "LIM",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BSB",
+      "number_sugerido": "8108",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Porta 1": -180
+      }
+    },
+    {
+      "base_atend": "CNF",
+      "number_sugerido": "0673",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -180,
+        "Controle de Acesso Porta 1": -180,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "2463",
+      "base_dest": "LIM",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "CWB",
+      "number_sugerido": "782",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "BOG",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "LIM",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "MAO",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "719",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120
+      }
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "507",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120
+      }
+    },
+      {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "SCL",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "UIO",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "UIO",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "VCP",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "CWB",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "FLN",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "8150",
+      "base_dest": "LIS",
+      "classificacao": "INTERNACIONAL EUR",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -240,
+        "Profiler 1": -120
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "MVD",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "8124",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -240
+      }
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "SJK",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "VCP",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+        {
+      "base_atend": "FOR",
+      "number_sugerido": "",
+      "base_dest": "MIA",
+      "classificacao": "INTERNACIONAL EUA",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NVT",
+      "number_sugerido": "",
+      "base_dest": "ASU",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NVT",
+      "number_sugerido": "",
+      "base_dest": "UIO",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "NVT",
+      "number_sugerido": "",
+      "base_dest": "VCP",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+{
+      "base_atend": "NVT",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "POA",
+      "number_sugerido": "8128",
+      "base_dest": "AEP",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "POA",
+      "number_sugerido": "2423",
+      "base_dest": "LIM",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "POA",
+      "number_sugerido": "741",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120,
+        "Triagem Bagagens 1": -180
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "8160",
+      "base_dest": "EZE",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120
+      }
+    },
+    {
+      "base_atend": "REC",
+      "number_sugerido": "8012",
+      "base_dest": "SCL",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {
+        "Controle de Acesso Rampa 1": -120,
+        "Controle de Acesso Porta 1": -120
+      }
+    },
+          {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "FLN",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "BEL",
+      "number_sugerido": "",
+      "base_dest": "VCP",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+     {
+      "base_atend": "FLN",
+      "number_sugerido": "",
+      "base_dest": "VIX",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    },
+    {
+      "base_atend": "VIX",
+      "number_sugerido": "",
+      "base_dest": "GRU",
+      "classificacao": "LATAM CARGO",
+      "servicos_sugeridos": {}
+    }
+  ]
+}

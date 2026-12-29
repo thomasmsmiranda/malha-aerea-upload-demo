@@ -1,0 +1,17 @@
+{
+  "cia": "cabo_verde",
+  "label": "Cabo Verde",
+  "unidade": "Cabo Verde Airlines - Varredura BR",
+  "modo": "aberto",
+  "destino_tipo": "select",
+  "comentario": "Input - Destino livre — validação: A-Z maiúsculo + hífen, máx 7 caracteres (ex: GRU, BSB-CGH)",
+  "rotas": [
+    {
+      "base_atend": "REC",
+      "number_sugerido": "",
+      "base_dest": "RAI",
+      "classificacao": "INTERNACIONAL",
+      "servicos_sugeridos": {}
+    }
+  ]
+}

@@ -1,0 +1,2555 @@
+{
+  "gerado_em": "2026-09-01T12:35:20",
+  "fonte": "Compilado acumulativo: 07 - JULHO 26 + 08 - AGOSTO 26 + 09 - SETEMBRO 26",
+  "periodos_combinados": [
+    "07 - JULHO 26 — 37 arquivo(s) processado(s)",
+    "08 - AGOSTO 26 — 37 arquivo(s) processado(s)",
+    "09 - SETEMBRO 26 — 30 arquivo(s) processado(s)"
+  ],
+  "total_chaves": 417,
+  "total_ocorrencias": 17517,
+  "regra_merge": "ocorrencias somadas entre periodos; sla_upload, sla_contratual e confianca do periodo mais recente (09) prevalecem",
+  "resumo_merge": {
+    "somente_acumulado_07_08": 158,
+    "somente_setembro": 4,
+    "ambos_somados": 255
+  },
+  "divergencias_configuracao": [
+    {
+      "chave": "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL TURN|Inspeção Cargas",
+      "acumulado_07_08": {
+        "sla_upload": -330,
+        "sla_contratual": 330,
+        "confianca": 0.27
+      },
+      "setembro_09": {
+        "sla_upload": -330,
+        "sla_contratual": 330,
+        "confianca": 0.28
+      },
+      "criterio": "prevaleceu 09 (mais recente)"
+    },
+    {
+      "chave": "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Inspeção em Aeronave 1",
+      "acumulado_07_08": {
+        "sla_upload": -60,
+        "sla_contratual": 60,
+        "confianca": 1.0
+      },
+      "setembro_09": {
+        "sla_upload": -175,
+        "sla_contratual": 60,
+        "confianca": 1.0
+      },
+      "criterio": "prevaleceu 09 (mais recente)"
+    }
+  ],
+  "ressalvas": [
+    "O arquivo base 07+08 nao somou ocorrencias em 43 chaves cujos valores eram identicos nos dois meses (bloco 'ambos_iguais' do merge anterior) — essas chaves seguem subcontadas neste acumulado.",
+    "09 foi gerado a partir de 30 arquivos, contra 37 em 07 e 37 em 08; as bases CGH, SDU e AJU nao aparecem em setembro."
+  ],
+  "chaves": {
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|BVS|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|FLL|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|FLL|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|FLL|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|FLL|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|FLL|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|FLL|INTERNACIONAL EUA|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|MEU|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|OIA|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 7,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|BEL|TUR|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|AAX|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|IAL|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|JDR|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|NDA|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 45,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|PDF|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|RRJ|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CNF|VAG|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CWB|GGJ-CWB|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 31,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CWB|GGJ|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 31,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CWB|TEC|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 30,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CWB|UMU-CWB|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 30,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CWB|UVI-CWB|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 30,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|CWB|UVI|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|AJU-REC|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|AJU|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|CJZ-REC|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 21,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|JAW-REC|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|JPO|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Controle de Acesso Porta 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Controle de Acesso Porta 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Inspeção em Aeronave 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Inspeção em Aeronave 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Inspeção em Aeronave 3": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Inspeção em Aeronave 4": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MAD|INTERNACIONAL EUR|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MVD|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MVD|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MVD|INTERNACIONAL|Inspeção em Aeronave 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|MVD|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Controle de Acesso Porta 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Controle de Acesso Porta 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Inspeção em Aeronave 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Inspeção em Aeronave 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Inspeção em Aeronave 3": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Inspeção em Aeronave 4": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|OPO|INTERNACIONAL EUR|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|QGP-REC|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 21,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|QGP|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "AZUL LINHAS AÉREAS - AZUL VARREDURA BR|REC|SET|AZUL CONECTA|Inspeção Conecta": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "CABO VERDE AIRLINES - VARREDURA BR|REC|RAI|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -270,
+      "sla_contratual": 270,
+      "ocorrencias": 17,
+      "confianca": 1.0
+    },
+    "CABO VERDE AIRLINES - VARREDURA BR|REC|RAI|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -270,
+      "sla_contratual": 270,
+      "ocorrencias": 17,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|BSB|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 95,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|BSB|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 95,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|BSB|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 95,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|BSB|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 95,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|CNF|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 130,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|CNF|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 130,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|CNF|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 130,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|CNF|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 130,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GIG|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 288,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GIG|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 288,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GIG|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 288,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GIG|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 288,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY-GRU|INTERNACIONAL RON CHEGADA|Controle de Acesso Porta 1": {
+      "sla_upload": 0,
+      "sla_contratual": 110,
+      "ocorrencias": 122,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY-GRU|INTERNACIONAL RON CHEGADA|Controle de Acesso Rampa 1": {
+      "sla_upload": 0,
+      "sla_contratual": 110,
+      "ocorrencias": 122,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY-GRU|INTERNACIONAL RON CHEGADA|Controle de Acesso Rampa 2": {
+      "sla_upload": 0,
+      "sla_contratual": 110,
+      "ocorrencias": 122,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL RON PARTIDA|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 120,
+      "ocorrencias": 122,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL RON PARTIDA|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 120,
+      "ocorrencias": 122,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL RON PARTIDA|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 120,
+      "ocorrencias": 122,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL RON PARTIDA|Inspeção Cargas": {
+      "sla_upload": -435,
+      "sla_contratual": 435,
+      "ocorrencias": 122,
+      "confianca": 0.5
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 339,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 339,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 339,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|GRU|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -330,
+      "sla_contratual": 330,
+      "ocorrencias": 339,
+      "confianca": 0.28
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|MAO|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 61,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|MAO|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 61,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|MAO|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 61,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|MAO|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 61,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|POA|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 98,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|POA|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 98,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|POA|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 98,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|POA|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 98,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|SSA|PTY|INTERNACIONAL TURN|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|SSA|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|SSA|PTY|INTERNACIONAL TURN|Controle de Acesso Rampa 2": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "COPA LINHAS AÉREAS - VARREDURA BR|SSA|PTY|INTERNACIONAL TURN|Inspeção Cargas": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|AJU|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 7,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MAO|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 35,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Profiler 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Profiler 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Profiler 3": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Profiler 4": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Selectee 2": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|MIA|INTERNACIONAL EUA|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|PBM|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 34,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|PBM|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 34,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BEL|PBM|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 34,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BPS|EZE|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BPS|EZE|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BPS|EZE|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|BSB|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 69,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGB|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|ARU-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|BPS-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|BSB-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 81,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|BYO-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|CGB-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|CGR-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|CNF-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 72,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|CWB-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 41,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|CXJ-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 7,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|FLN-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 35,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|FOR-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|GEL-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 7,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|GIG-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|GYN-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 29,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|IGU-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|IOS-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|JPA-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 7,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|NVT-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|PET-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|POA-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 41,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|RAO-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|REC-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 56,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|SDU-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 168,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|SSA-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 41,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|CGH|VIX-CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 10,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 64,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|EZE|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|EZE|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|EZE|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 90,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Selectee 2": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MCO|INTERNACIONAL EUA|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Selectee 2": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MIA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 7,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MVD|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MVD|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|MVD|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|FOR|SSA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 114,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 114,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 114,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|AEP|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 15,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|AJU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ASU|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 34,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ASU|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 34,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ASU|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 34,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|BPS|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 14,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|CGR|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|CNF|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|COR|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 31,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|COR|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 31,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|COR|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 31,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|CWB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|EZE|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 120,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|EZE|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 120,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|EZE|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 120,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|EZE|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 9,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|FLN|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|FOR|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 14,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|GYN|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|IGU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -300,
+      "sla_contratual": 300,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -175,
+      "sla_contratual": 60,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Inspeção em Aeronave 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Líder": {
+      "sla_upload": -360,
+      "sla_contratual": 360,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JFK|INTERNACIONAL EUA|Selectee 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|JPA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|LIS|INTERNACIONAL EUR|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|LIS|INTERNACIONAL EUR|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MCZ|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MDZ|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MDZ|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MDZ|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MVD|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 44,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MVD|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 44,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MVD|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 44,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|MVD|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|NAT|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|NVT|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|POA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|REC|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ROS|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ROS|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ROS|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|ROS|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|SSA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|VCP|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GIG|VIX|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 10,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 316,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 316,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 316,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|ASU|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 90,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|ASU|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 90,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|ASU|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 90,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|AUA|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|AUA|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|AUA|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BEL-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BEL|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BRC|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BRC|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BRC|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 19,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BSB-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 69,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|BSB|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 69,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|CCS|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|CCS|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|CCS|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|CGB-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|CGB|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|CNF-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|EZE|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|EZE|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|EZE|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|FOR-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 89,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|GYN-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 45,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|GYN|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 71,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|JPA-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|JPA|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|LIM|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|LIM|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|LIM|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MAO-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 130,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MAO|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MCZ-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MCZ|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MDZ|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 49,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MDZ|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 49,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MDZ|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 49,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MVD|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 108,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MVD|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 108,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|MVD|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 108,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|POA-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 86,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|POA|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 87,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|PUJ|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 32,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|PUJ|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 32,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|PUJ|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 32,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|REC-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|REC|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 66,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|ROS|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|ROS|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|ROS|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|SLZ-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|SSA-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 65,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|SSA|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 104,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|THE|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|VIX-GRU|GOL MELI CHEGADA|GRIS": {
+      "sla_upload": 0,
+      "sla_contratual": 240,
+      "ocorrencias": 66,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|VIX|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 78,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|VVI|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 78,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|VVI|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 78,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GRU|VVI|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 78,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GYN|CGB|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GYN|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GYN|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 3,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GYN|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 45,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|GYN|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 35,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|IGU|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|IGU|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 9,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|IGU|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 37,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JOI|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 42,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JPA|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JPA|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JPA|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JPA|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JPA|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|JPA|MCZ|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|FOR|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 131,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 4,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Profiler 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Profiler 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Profiler 3": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Profiler 4": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Selectee 2": {
+      "sla_upload": -90,
+      "sla_contratual": 90,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MAO|MIA|INTERNACIONAL EUA|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 11,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MCZ|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MCZ|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 36,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MCZ|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MCZ|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|MCZ|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 12,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|AEP|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 1,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 9,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 6,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|MVD|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|MVD|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|NAT|MVD|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|POA|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 86,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 18,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 20,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 29,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|COR|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|COR|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|COR|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 22,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 28,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|REC|SSA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 59,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SDU|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 65,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SDU|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 103,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SDU|SSA|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SLZ|BEL|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SLZ|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 14,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 38,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|CNF|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 5,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|FOR|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 90,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 27,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 66,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 8,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|SSA|REC|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 27,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|THE|SLZ|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 79,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VCP|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 55,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VIX|BSB|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 2,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VIX|CGH|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 32,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VIX|GIG|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 53,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VIX|GRU|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 66,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VIX|GRU|VARREDURA|Inspeção em Aeronave 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 65,
+      "confianca": 1.0
+    },
+    "GOL LINHAS AÉREAS - VARREDURA BR|VIX|REC|GOL MELI|GRIS": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|BSB|LIM|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 61,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|BSB|LIM|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 61,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|BSB|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 75,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|BSB|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 75,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CNF|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 54,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CNF|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 54,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CNF|SCL|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 54,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CWB|LIM|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CWB|LIM|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CWB|LIM|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CWB|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 67,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CWB|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 67,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|CWB|SCL|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 67,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FLN|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 245,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FLN|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 245,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|LIS|INTERNACIONAL EUR|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|LIS|INTERNACIONAL EUR|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|LIS|INTERNACIONAL EUR|Profiler 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|LIS|INTERNACIONAL EUR|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 26,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Catering": {
+      "sla_upload": -360,
+      "sla_contratual": 360,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Controle de Acesso Porta 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Controle de Acesso Rampa 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 3": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Inspeção em Aeronave 4": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Líder": {
+      "sla_upload": -360,
+      "sla_contratual": 360,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Profiler 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Profiler 2": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Profiler 3": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Selectee 1": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Selectee 2": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Selectee 3": {
+      "sla_upload": -60,
+      "sla_contratual": 60,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|MIA|INTERNACIONAL EUA|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|FOR|SCL|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -240,
+      "sla_contratual": 240,
+      "ocorrencias": 9,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|AEP|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|AEP|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|AEP|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|LIM|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|LIM|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|LIM|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 39,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|POA|SCL|INTERNACIONAL|Triagem Bagagens 1": {
+      "sla_upload": -180,
+      "sla_contratual": 180,
+      "ocorrencias": 52,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|REC|EZE|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|REC|EZE|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 13,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|REC|SCL|INTERNACIONAL|Controle de Acesso Porta 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 17,
+      "confianca": 1.0
+    },
+    "LATAM LINHAS AÉREAS - VARREDURA BR|REC|SCL|INTERNACIONAL|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 17,
+      "confianca": 1.0
+    },
+    "MODERN LOGISTICS - VARREDURA BR|SSA|GRU-SSA|CARGUEIRO|Controle de Acesso Rampa 1": {
+      "sla_upload": 0,
+      "sla_contratual": 60,
+      "ocorrencias": 66,
+      "confianca": 1.0
+    },
+    "MODERN LOGISTICS - VARREDURA BR|SSA|GRU|CARGUEIRO|Controle de Acesso Rampa 1": {
+      "sla_upload": -120,
+      "sla_contratual": 120,
+      "ocorrencias": 67,
+      "confianca": 1.0
+    }
+  }
+}
